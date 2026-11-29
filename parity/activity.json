@@ -1,11 +1,211 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-28T03:16:35.528Z",
+  "generatedAt": "2026-11-29T17:08:22.001Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "ed1a34dda09f675c7ddde00e464368a44f2227a6",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.105.0 (#6779)",
+        "at": "2026-11-29T16:59:21Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e1ea45acdb60634e8a9d35bd1d16478bde29c0e4",
+        "subject": "chore(main): release 2.105.0 (#6704)",
+        "at": "2026-11-29T16:14:46Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a32f6d656015b5b5be349d593123ecc3125a9907",
+        "subject": "feat(cli): ship the CLI as compose-render, with compose-preview as a deprecated alias (#6778)",
+        "at": "2026-11-29T16:05:41Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "1e963a87cda2b9e6ad6f1d1b6553abf95c2a5158",
+        "subject": "fix: drop Intel Mac (macOS x86_64) support (breaking) (#6777)",
+        "at": "2026-11-29T13:42:57Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "67bec3d0880c03f1b0085531791dc843b39039f9",
+        "subject": "docs(site): simulator sign-in, backup and restore, and current gaps (#6776)",
+        "at": "2026-11-29T08:36:07Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "01f5e389e560cb95d0270ccd3696a9f11b73923d",
+        "subject": "chore(cli): stop forwarding lib-daemon-android to standalone android-simulator (#6773)",
+        "at": "2026-11-28T16:05:29Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b048049e0a113138086d1215b893a73550666c14",
+        "subject": "feat(gradle-plugin): add AGP Compose Preview Screenshot Testing interop (#6757)",
+        "at": "2026-11-28T15:38:19Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "faa12a4baacf968658d15f78efb6bdaddc00a44e",
+        "subject": "ci: run the Simulator smoke on a built android-simulator, and fix CliRouterTest after the move (#6772)",
+        "at": "2026-11-28T15:28:05Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "64975a7ff76cde8eec2335b419bf3d8ee643d9db",
+        "subject": "chore: remove samples/rive, now in yschimke/android-simulator (#6771)",
+        "at": "2026-11-28T15:27:52Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f5a755ef1093ee895c5f153e85036052882b4d01",
+        "subject": "fix(simulator): address #6769 review findings for DWF sidecars, dwf-runtime offline mode, and host-natives watcher (#6770)",
+        "at": "2026-11-28T14:50:38Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "db451e1a0f7da93e8afc0316aea0cd549de71ca1",
+        "subject": "refactor(simulator): move simulator modules to yschimke/android-simulator (#6769)",
+        "at": "2026-11-28T14:46:35Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "86cb0ac3d50df045fe512937c7b3411839f7d434",
+        "subject": "feat(simulator): add modular Firebase emulator and local IPC support (#6748)",
+        "at": "2026-11-28T14:12:13Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "d302c6add6da7ed66860cbc18ebf4e78276126da",
+        "subject": "fix(simulator): preserve Skiko native provisioning in ApkDwfCompilerMain (#6763)",
+        "at": "2026-11-28T14:08:55Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "d4a651b8344f9569df97d1ab8c72cf32d08acc9d",
+        "subject": "fix(simulator): Rive host build on glibc 2.28, and its Compose API fails cleanly (#6760)",
+        "at": "2026-11-28T14:07:10Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f84ee3a442c50d8b21bbdfa415753d474304f02f",
+        "subject": "refactor(simulator): extract :simulator-cli module from :cli (#6761)",
+        "at": "2026-11-28T13:37:25Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0bb7c173f8275e0548b45cc377074442ca97eed3",
+        "subject": "feat(simulator): build the Rive host library for macOS too (#6759)",
+        "at": "2026-11-28T13:37:02Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f0fc495d669fc1fec4e4d70521d763edddd183b9",
+        "subject": "fix(simulator): retarget R8 super calls to indirect superinterface defaults (#6758)",
+        "at": "2026-11-28T12:55:47Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "44dc25f2a3194b08dd779f94df464ae8d4bd2348",
+        "subject": "fix(simulator): address Codex review findings for GMS Auth (#6750) (#6752)",
+        "at": "2026-11-28T12:25:43Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "69c5ccd8a2c1c9279866e87021a691c36a98a8fc",
+        "subject": "feat(simulator): run Rive apps, with a host librive-android and TextureView surfaces (#6753)",
+        "at": "2026-11-28T12:16:54Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "8fa432340d3680aa284de7166e2cf7fd582c7f80",
+        "subject": "fix(simulator): join calendar visibility into instances and split AND selection clauses quote-awarely (#6756)",
+        "at": "2026-11-28T12:11:11Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2b0f49bd03eceeeb3c7da31d4798d4be1fb17fc5",
+        "subject": "fix(simulator): harden MediaStoreProvider selection/filenames and resolve CalendarContract.Instances (#6755)",
+        "at": "2026-11-28T11:58:48Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0bfd968fe67344d05ab6ea36b9fce3fa8abe68b2",
+        "subject": "feat(simulator): add MediaStore, CalendarProvider, Toast a11y events, appops, and test isolation (#6754)",
+        "at": "2026-11-28T11:45:24Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "777f37b0307152f7f85bad3daf0cfd93fa302bd3",
+        "subject": "feat(simulator): add modular GMS Auth & Identity simulation (:simulator-gms-auth) (#6750)",
+        "at": "2026-11-28T11:13:07Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "04267bba2956145b1693eb2559624881c8596152",
+        "subject": "fix(simulator): resolve APK converter and instrumentation runner bugs (#6745)",
+        "at": "2026-11-28T11:06:42Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "21a114c0af89f5957fa35b034a959557d5627961",
+        "subject": "feat(simulator): integrate androidTest with AGP Gradle Managed Devices (#6744)",
+        "at": "2026-11-28T10:50:40Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "a110c0a3443bb0efcfe4ed8b394bb0676847872d",
         "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4 (#6732)",
@@ -282,206 +482,6 @@
         "sha": "d1477dbb34a9603dd22fb00751d4e6e42113f868",
         "subject": "chore(ci): update the design-artifacts export driver to v2.104.0 (#6705)",
         "at": "2026-11-24T22:58:39Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0f67022152b54c196c8f1b8070ac590d26042bc3",
-        "subject": "feat: audio files and codecs in the simulator, test-APK context and assets (#6703)",
-        "at": "2026-11-24T22:51:22Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6b6fe42c97f447fa846e5a0114083819165b2fa6",
-        "subject": "chore(main): release 2.104.0 (#6699)",
-        "at": "2026-11-24T22:15:52Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1e302832b783bfbf8788dc69a62cc6f83a250824",
-        "subject": "chore(deps): bump the actions-minor group with 2 updates (#6694)",
-        "at": "2026-11-24T22:15:39Z",
-        "author": "dependabot[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "460c32512a8e072def077aa98aef9a0ce98e2f10",
-        "subject": "feat: simulatorDebugAndroidTest runs androidTest suites in the simulator from Gradle (#6702)",
-        "at": "2026-11-24T21:40:06Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1fc9933f8547f473e2231deaf32961ccb9aa8678",
-        "subject": "fix(discovery): keep a container sticker's target when its name singles the container out (#6701)",
-        "at": "2026-11-24T17:25:02Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5bd2a7dac4c2910d7b0d0a1436f3c00f728fe60b",
-        "subject": "feat: run androidTest APKs in the simulator (prototype) (#6700)",
-        "at": "2026-11-24T17:10:46Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "facc27919004be7345d9ae09f9bc7f023b45ccc9",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.29.1 (#6697)",
-        "at": "2026-11-24T14:32:51Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c4a961f82e0e8d827cacdf86e1a3305c4e4bef3c",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.103.1 (#6696)",
-        "at": "2026-11-24T14:03:21Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d6abda896f84faa8f1c50510b6545c05a76950cd",
-        "subject": "chore: remove usage-source-psi module and stale spatial-scene schema (#6693)",
-        "at": "2026-11-24T13:54:08Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8911ffd9bc1b03dfcf478b90dd56a4818232c968",
-        "subject": "chore(deps): update dependency yschimke/compose-preview-xr to v2.0.6 (#6695)",
-        "at": "2026-11-24T13:35:17Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "514330c6c615904a679d62562f62d5c29f3df5ed",
-        "subject": "chore(main): release 2.103.1 (#6683)",
-        "at": "2026-11-24T13:12:52Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a58a3347ec6d4049aaa3c9921c13b132846c3aad",
-        "subject": "chore: clean up post-split leftovers and stale docs (#6692)",
-        "at": "2026-11-24T10:17:18Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "072d0a7b05dd43a0824d059c69b549ea80c8a40b",
-        "subject": "fix(deps): update metro to v1.6.0 (#6690)",
-        "at": "2026-11-24T03:06:08Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f58533a652f0f53540b2661272c1be0a3ede5727",
-        "subject": "chore(deps): update dependency ee.schimke.composeai:rc-players-bom to v3.12.1 (#6689)",
-        "at": "2026-11-23T20:02:37Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "dece93e53566ad8c99b7e8372ed53391a5f5b009",
-        "subject": "chore(deps): bump the actions-minor group with 2 updates (#6687)",
-        "at": "2026-11-23T20:00:41Z",
-        "author": "dependabot[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "aa0be891454e2c8ba80b3eaaa9def1c3db33bbd7",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v3.12.1 (#6688)",
-        "at": "2026-11-23T11:02:04Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "26a4f97bfa86283812e2d1cf1fbc24da9f1c85ab",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.46.0 (#6686)",
-        "at": "2026-11-23T03:11:43Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "62e9554cfc0b74455e0b5efff84dd112a48758b3",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.29.0 (#6685)",
-        "at": "2026-11-22T14:35:08Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0a2a2fa1841618c04d1a78085924242779ec0131",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v3.12.0 (#6684)",
-        "at": "2026-11-22T05:11:10Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "755c55a2f5aab244c42136d67727223158c8c8a2",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v3.11.0 (#6682)",
-        "at": "2026-11-21T22:36:56Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6afe54c1fef1186ca0c148ee7fbf5ed759c64f8d",
-        "subject": "chore(renovate): allow Robolectric 4.18 again (#6681)",
-        "at": "2026-11-21T18:11:53Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b2e8b2df0a61c968f2f067806401bbc6ffd39d81",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.103.0 (#6680)",
-        "at": "2026-11-21T17:20:10Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "88e12c7e3661022d26d50a94e10d97bbaaee785f",
-        "subject": "chore(main): release 2.103.0 (#6672)",
-        "at": "2026-11-21T17:18:10Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ccc39702e1c1313d33b113f4fa06af5fae9b2df3",
-        "subject": "fix(deps): bump Remote Compose trio to alpha24 to match rc-players 3.10.0 (#6678)",
-        "at": "2026-11-21T17:17:55Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a5280d749dba6d3a22570edc74e0376dcef41a05",
-        "subject": "chore(deps): update dependency yschimke/compose-preview-xr to v2.0.5 (#6679)",
-        "at": "2026-11-21T16:43:36Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
