@@ -1,11 +1,83 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-30T09:10:58.825Z",
+  "generatedAt": "2026-11-30T22:57:16.285Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "31678a104a183b2eb6feb03ed322b2b73c3bf7cd",
+        "subject": "chore(main): release 2.107.0 (#6792)",
+        "at": "2026-11-30T22:24:50Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e38c6fe33867e2b83fd2da30ad82aedb86a68058",
+        "subject": "fix(render-host): no live lane when the render runner is not there (#6797)",
+        "at": "2026-11-30T21:59:39Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0da59aaf6154f74f95c414ac57c0b6219467eec9",
+        "subject": "fix(deps): update dependency org.conscrypt:conscrypt-android to v2.10.0 (#6796)",
+        "at": "2026-11-30T21:37:03Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f6d80f35aad0e969819934a30dadf887ef5801ff",
+        "subject": "feat(render-host): run live catalog daemons in the render-run guest (#6795)",
+        "at": "2026-11-30T21:29:27Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "6331efa3d367f28d64168c347e710f6062b1ed34",
+        "subject": "fix(bundle): keep searching repositories after a strict mismatch (#6791)",
+        "at": "2026-11-30T10:04:19Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "47996306fa27e807b0ce5997888ab8991492d0e1",
+        "subject": "feat(cli): compose-render shared options: positional previews, -o, -v/-vv, one exit-code table (#6789)",
+        "at": "2026-11-30T09:59:31Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f71a8da1817b98dbac5ba28ca71f57a6685804b2",
+        "subject": "fix(render-host): give render children an allowlisted environment (#6787)",
+        "at": "2026-11-30T09:49:24Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "92cfb26721e5fde85632b331df2392107b66d74c",
+        "subject": "fix(bundle): verify every Maven coordinate a live bundle executes (#6790)",
+        "at": "2026-11-30T09:48:25Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "ea73ca345fb5228d8b467cf39a6a381eb0e20346",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.106.0 (#6788)",
+        "at": "2026-11-30T09:36:27Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "f2ff9e16f953e61c154ee1f6ec1000a0edb15dcc",
         "subject": "chore(main): release 2.106.0 (#6782)",
@@ -410,78 +482,6 @@
         "sha": "fd0e1f4e46c69a8b1257abd986c4f3a55833ee6c",
         "subject": "fix(gradle-plugin): include buildSrc and included builds in sourceWatch.buildFiles (#6718)",
         "at": "2026-11-26T21:30:15Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c8cdbc0c06b3ab755811036c8d9a86527760ad29",
-        "subject": "fix(deps): update androidx-wear to v1.7.2 (#6723)",
-        "at": "2026-11-26T20:16:41Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "19eac4b1aaae8f4de621819976ed98c70706c1ae",
-        "subject": "chore: update the host-natives index and AndroidX survey (#6716)",
-        "at": "2026-11-26T09:30:17Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1d69477fe34f2f74d47522c080cee78404fa8d8a",
-        "subject": "ci: move the AdaptiveJetStream XR patch to androidx.xr.compose 1.0.0-rc01 (#6719)",
-        "at": "2026-11-26T09:15:30Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9b9b1689dfce53ce18137ed20b30a9a30c096a11",
-        "subject": "feat: simulator instrumentation runs honour the test runner's application, start at API 33, and find Google samples' tests (#6717)",
-        "at": "2026-11-26T08:37:47Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2939867e2428036da2e7d8e57b4787866b3c5c2f",
-        "subject": "feat: app-hosted widgets, frame-commit callbacks and am wait-for-broadcast-idle in the simulator (#6715)",
-        "at": "2026-11-26T06:52:29Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9e34a8d802f3557852e6e109027a8b4519b26e2a",
-        "subject": "fix(deps): update robolectric to v4.18.1 (#6707)",
-        "at": "2026-11-26T03:28:27Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "16d56e1df90e7e35fe8f1adaf4c59fc913f1ec66",
-        "subject": "chore(deps): bump the actions-minor group with 3 updates (#6711)",
-        "at": "2026-11-26T03:02:27Z",
-        "author": "dependabot[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9eaca9ab0738f7886328c27aed9006c4a5d917e4",
-        "subject": "fix(deps): update androidx to v1.0.0-rc01 (#6714)",
-        "at": "2026-11-25T20:45:31Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "780e6c39d2bc0bfc4da27ab3b95d2218ee29199e",
-        "subject": "ci: plan the release PR head, not FETCH_HEAD after the tag fetch (#6712)",
-        "at": "2026-11-25T20:35:00Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
