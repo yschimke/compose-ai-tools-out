@@ -1,11 +1,43 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-30T07:07:39.677Z",
+  "generatedAt": "2026-11-30T09:10:58.825Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "f2ff9e16f953e61c154ee1f6ec1000a0edb15dcc",
+        "subject": "chore(main): release 2.106.0 (#6782)",
+        "at": "2026-11-30T08:55:06Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "1fd58d11f9f22801b3169d36b1ff343b7955b036",
+        "subject": "docs(site): bring the simulator's gaps up to date (#6786)",
+        "at": "2026-11-30T08:51:23Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3a058d2de4b7d3bb06fced0e60b41b9c9e5a1bd2",
+        "subject": "feat(cli): `compose-render render` reports each preview, as `show` does (#6785)",
+        "at": "2026-11-30T08:17:29Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0a7a9e4eda08965ddf10750de4f8a80c5920bd7a",
+        "subject": "feat(cli): route the compose-render command surface, and stop `update --help` from updating (#6784)",
+        "at": "2026-11-30T07:06:49Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "738b159272c22f24608adb5fe54c34f18c818bc4",
         "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.1.0 (#6783)",
@@ -450,38 +482,6 @@
         "sha": "780e6c39d2bc0bfc4da27ab3b95d2218ee29199e",
         "subject": "ci: plan the release PR head, not FETCH_HEAD after the tag fetch (#6712)",
         "at": "2026-11-25T20:35:00Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a03c9d3a8a5fc9a76c4d71230f0a1ea526beed79",
-        "subject": "feat: honour @SdkSuppress in simulator instrumentation runs; fix enum InnerClasses flags; optional XR stays a phone (#6713)",
-        "at": "2026-11-25T20:22:01Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c6ab7a06fdfddd074fe66d9b02807a68ee62ff42",
-        "subject": "feat: UiAutomator and PixelCopy in simulator instrumentation runs; the simulated clock keeps up with real time (#6710)",
-        "at": "2026-11-25T09:33:14Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "197831f48960fbc0b71784c951f811afbe249613",
-        "subject": "build: unpin CMP 1.12 / Gradle 9.9.1 and enforce client compatibility floors (#6709)",
-        "at": "2026-11-25T07:44:53Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b5637cc4c2713cceade842d39cb83ee43af0f52e",
-        "subject": "feat: faster simulator instrumentation runs: remembered setup, --shards, --pool (#6708)",
-        "at": "2026-11-25T07:24:14Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
