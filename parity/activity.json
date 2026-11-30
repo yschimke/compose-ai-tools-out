@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-30T06:25:11.787Z",
+  "generatedAt": "2026-11-30T07:07:39.677Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "738b159272c22f24608adb5fe54c34f18c818bc4",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.1.0 (#6783)",
+        "at": "2026-11-30T07:00:12Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "139acc11fd7f2768031ed3b73957b0359fda594f",
+        "subject": "feat(cli): add `compose-render mcp call` for one MCP tool call from the command line (#6780)",
+        "at": "2026-11-30T06:51:46Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "93f784d377430466749d4ae8847333ff5d695e51",
+        "subject": "fix(cli): recognize --pair-module and session daemon flags for android-simulator (#6781)",
+        "at": "2026-11-30T06:50:45Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "ed1a34dda09f675c7ddde00e464368a44f2227a6",
         "subject": "chore(ci): update the design-artifacts export driver to v2.105.0 (#6779)",
@@ -459,30 +483,6 @@
         "subject": "feat: faster simulator instrumentation runs: remembered setup, --shards, --pool (#6708)",
         "at": "2026-11-25T07:24:14Z",
         "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6e258d4e022b72e489564bc1276e0181cdd8f787",
-        "subject": "refactor: simulator shadows and media in their own packages; host codec and seek fixes (#6706)",
-        "at": "2026-11-25T05:15:30Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b438de14121296577c4fc77fa1a35f9efc2b2a39",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.47.0 (#6698)",
-        "at": "2026-11-25T03:17:57Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d1477dbb34a9603dd22fb00751d4e6e42113f868",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.104.0 (#6705)",
-        "at": "2026-11-24T22:58:39Z",
-        "author": "renovate[bot]",
         "previewIds": [],
         "components": []
       }
