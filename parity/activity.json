@@ -1,11 +1,75 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-01T09:45:07.317Z",
+  "generatedAt": "2026-12-01T22:31:56.621Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "4d33031ef7735bf086ddd46da41945a547230f55",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.107.3 (#6818)",
+        "at": "2026-12-01T22:19:04Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "4dbb2c9733abcfc64fd34b888f4a97816f4ea024",
+        "subject": "chore(deps): update dependency yschimke/compose-preview-xr to v2.0.7 (#6816)",
+        "at": "2026-12-01T22:18:00Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "15afeb91ae605ecedab62befef26d58779e985ca",
+        "subject": "fix(bundle): record built jar sha256 on unhashed Bazel Maven coordinates (#6814)",
+        "at": "2026-12-01T22:13:38Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "32fc2c6990de3513150c8d1c0dd79f4a0c33856d",
+        "subject": "chore(main): release 2.107.3 (#6815)",
+        "at": "2026-12-01T22:04:48Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "815f8ac8b3e290d810ac4200dff582d59436c200",
+        "subject": "fix(deps): update compose-preview-contracts to 3.48.0 and compose-preview-daemon to 3.30.0 (#6813)",
+        "at": "2026-12-01T22:03:05Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b363d32eca3629675342d858ff62428ebb869b29",
+        "subject": "chore(deps): bump the actions-minor group with 2 updates (#6812)",
+        "at": "2026-12-01T19:47:36Z",
+        "author": "dependabot[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3839b2038ec9ef150990db2357c897de4af0a102",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.107.2 (#6811)",
+        "at": "2026-12-01T09:44:19Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "9d48c11578c6f9a084055e07c0b5a83cbc54d266",
+        "subject": "ci: refresh stale preview comments on skip_paths and propagate early publish errors (#6809)",
+        "at": "2026-12-01T09:39:42Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "e48b025f54203f9d9f7de57661d60d8223c21151",
         "subject": "chore(main): release 2.107.2 (#6803)",
@@ -418,70 +482,6 @@
         "sha": "04267bba2956145b1693eb2559624881c8596152",
         "subject": "fix(simulator): resolve APK converter and instrumentation runner bugs (#6745)",
         "at": "2026-11-28T11:06:42Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "21a114c0af89f5957fa35b034a959557d5627961",
-        "subject": "feat(simulator): integrate androidTest with AGP Gradle Managed Devices (#6744)",
-        "at": "2026-11-28T10:50:40Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a110c0a3443bb0efcfe4ed8b394bb0676847872d",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4 (#6732)",
-        "at": "2026-11-28T03:09:57Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8ab731cadc7288d7055a1585b6ea1bc22c38c304",
-        "subject": "chore(deps): bump the actions-minor group with 4 updates (#6733)",
-        "at": "2026-11-28T03:02:26Z",
-        "author": "dependabot[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ae16a7189ebc69718e945340467d0d6879d16cfa",
-        "subject": "feat(simulator): curve Wear GSB along 12 o'clock arc with cached Google Sans Flex (#6740)",
-        "at": "2026-11-27T23:08:18Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "bf829144b3437d0ec709db6839b8abfb2734c86a",
-        "subject": "refactor(simulator): split simulator-host into core, wearable, mobile, and wear modules (#6743)",
-        "at": "2026-11-27T23:01:01Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3aef2b1ae5dc3ea06a402924fe13877416b567b5",
-        "subject": "feat(simulator): add comprehensive Wear Health Services support (#6742)",
-        "at": "2026-11-27T22:56:26Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d75e9c70519121278052a17049e350c918e33498",
-        "subject": "chore(deps): update eclipse-temurin docker tag to v17.0.21.1_2-jdk (#6739)",
-        "at": "2026-11-27T21:19:48Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "77ff794a44db84f62a3a6b8864d85ecd9d4932dd",
-        "subject": "feat: add Wear OS global status bar support to simulator (#6738)",
-        "at": "2026-11-27T21:14:26Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
