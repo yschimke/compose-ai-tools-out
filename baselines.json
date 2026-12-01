@@ -1764,7 +1764,7 @@
     "functionName": "lottie/spin.json",
     "module": "samples:android",
     "renderBasename": "lottie__lottie_spin.png",
-    "sha256": "854c8ead2f4c35f34b9f3f00c0a62888f70a44dea360fa10717fc4f94bf16a5b",
+    "sha256": "7eafbe94078ec4c85e31a6f92a706794a192f076e0ea3903c1ffacddd1c73e31",
     "sourceFile": null
   },
   "samples:android/lottie__lottie_spin#1": {
@@ -1780,7 +1780,7 @@
     "functionName": "svg/badge.svg",
     "module": "samples:android",
     "renderBasename": "svg__svg_badge.png",
-    "sha256": "3cb163e79ad2cbd3bf6b38bc1b6c256374d426a498d61c91e32e63c3f1513fe5",
+    "sha256": "677cdc4d79d7f9a9fde10dc285f012b6827b0199eb2501d1c7ee1464fb0fa57b",
     "sourceFile": null
   },
   "samples:android/themecatalog__Brand_Dark": {
@@ -1964,7 +1964,7 @@
     "functionName": "LottieSpinQuarterPreview",
     "module": "samples:cmp",
     "renderBasename": "LottieSpinQuarterPreview-d4eed04d.png",
-    "sha256": "b952083a033a5d99c65a125276ee9f48a9d70be9d53b1d4a6b7c5c2fdd4863df",
+    "sha256": "8207b14377a0b0bf54dd98cf788d574ca0198be329c4d4f634df7b2eaea04b76",
     "sourceFile": "src/main/kotlin/com/example/samplecmp/LottiePreviews.kt"
   },
   "samples:cmp/com.example.samplecmp.LottiePreviewsKt.LottieSpinStartPreview": {
@@ -1972,7 +1972,7 @@
     "functionName": "LottieSpinStartPreview",
     "module": "samples:cmp",
     "renderBasename": "LottieSpinStartPreview-5e829e09.png",
-    "sha256": "b952083a033a5d99c65a125276ee9f48a9d70be9d53b1d4a6b7c5c2fdd4863df",
+    "sha256": "29148d553cc7831a6441fd2216dadf892e857a86e03067d90113161896275a8d",
     "sourceFile": "src/main/kotlin/com/example/samplecmp/LottiePreviews.kt"
   },
   "samples:cmp/com.example.samplecmp.MultiTouchDrawingPreviewKt.MultiTouchDrawingPreview_Multi-Touch Drawing": {
@@ -2516,7 +2516,7 @@
     "functionName": "lottie/spin.json",
     "module": "samples:cmp",
     "renderBasename": "lottie__lottie_spin.png",
-    "sha256": "b9495f9d5f359472fbabbffab6c329fdd063cf3c370313573baab28836295ce9",
+    "sha256": "7eafbe94078ec4c85e31a6f92a706794a192f076e0ea3903c1ffacddd1c73e31",
     "sourceFile": null
   },
   "samples:cmp/lottie__lottie_spin#1": {
@@ -2524,7 +2524,7 @@
     "functionName": "lottie/spin.json",
     "module": "samples:cmp",
     "renderBasename": "lottie__lottie_spin_animated.png",
-    "sha256": "bdb33c85f42e2d3b7bbdddec8b76c0c3de282c1599b230ee40a6cd8ae54d1820",
+    "sha256": "459bd52a6b917978f12c365b8540ca45c5028c373f17a77fc48e6a3863ebb1e1",
     "sourceFile": null
   },
   "samples:cmp/svg__svg_badge": {
