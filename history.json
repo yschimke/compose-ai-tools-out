@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "3c1525a152f6d18b5b92e2d5f849243cf6ab347a",
+    "generatedFrom": "8fa3ac21f079119daad209d47f829e8225623a60",
     "previews": {
         "samples:android-alpha/com.example.samplealpha.FocusRingPreviewsKt.FocusOverlayPreview_Focus Overlay": {
             "path": "renders/samples:android-alpha/FocusOverlayPreview_Focus_Overlay-30b93fa8.png",
@@ -3466,6 +3466,13 @@
             "path": "renders/samples:android/lottie__lottie_spin.png",
             "versions": [
                 {
+                    "blob": "7a3c722fa734172fcc88c3804e0711932689dda4",
+                    "commit": "8fa3ac21f079119daad209d47f829e8225623a60",
+                    "date": "2026-12-01T22:20:39Z",
+                    "sourceSha": "815f8ac8",
+                    "commits": 1
+                },
+                {
                     "blob": "0eb24a30a4b17087ca18ddd44918a03d4f27a9f6",
                     "commit": "93bbe4c22e5a5d8c1835e80c6ab07efcd958be60",
                     "date": "2026-11-24T14:00:26Z",
@@ -3473,7 +3480,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -3496,6 +3503,13 @@
             "path": "renders/samples:android/svg__svg_badge.png",
             "versions": [
                 {
+                    "blob": "f4b0f162bcd78949e649b4709a289e0935f50d97",
+                    "commit": "8fa3ac21f079119daad209d47f829e8225623a60",
+                    "date": "2026-12-01T22:20:39Z",
+                    "sourceSha": "815f8ac8",
+                    "commits": 1
+                },
+                {
                     "blob": "c2c7888ac5a7412bd340e729ad8a0926b385a9cd",
                     "commit": "93bbe4c22e5a5d8c1835e80c6ab07efcd958be60",
                     "date": "2026-11-24T14:00:26Z",
@@ -3503,7 +3517,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -3848,6 +3862,13 @@
             "path": "renders/samples:cmp/LottieSpinQuarterPreview-d4eed04d.png",
             "versions": [
                 {
+                    "blob": "71520254179277133f84e940fa8b7800e0f1ae2b",
+                    "commit": "8fa3ac21f079119daad209d47f829e8225623a60",
+                    "date": "2026-12-01T22:20:39Z",
+                    "sourceSha": "815f8ac8",
+                    "commits": 1
+                },
+                {
                     "blob": "138d87d87d512aa6696cd509bdb3401d3f1414fc",
                     "commit": "3c1525a152f6d18b5b92e2d5f849243cf6ab347a",
                     "date": "2026-11-25T08:10:05Z",
@@ -3862,13 +3883,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
-            "flapCount": 0
+            "flapCount": 1
         },
         "samples:cmp/com.example.samplecmp.LottiePreviewsKt.LottieSpinStartPreview": {
             "path": "renders/samples:cmp/LottieSpinStartPreview-5e829e09.png",
             "versions": [
+                {
+                    "blob": "ccbff23e4991bb7eb1b3da61249ccc11f4e3e445",
+                    "commit": "8fa3ac21f079119daad209d47f829e8225623a60",
+                    "date": "2026-12-01T22:20:39Z",
+                    "sourceSha": "815f8ac8",
+                    "commits": 1
+                },
                 {
                     "blob": "138d87d87d512aa6696cd509bdb3401d3f1414fc",
                     "commit": "3c1525a152f6d18b5b92e2d5f849243cf6ab347a",
@@ -3884,9 +3912,9 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
-            "flapCount": 0
+            "flapCount": 1
         },
         "samples:cmp/com.example.samplecmp.MultiTouchDrawingPreviewKt.MultiTouchDrawingPreview_Multi-Touch Drawing": {
             "path": "renders/samples:cmp/MultiTouchDrawingPreview_Multi_Touch_Drawing-8e0044b7.png",
@@ -5072,6 +5100,13 @@
             "path": "renders/samples:cmp/lottie__lottie_spin.png",
             "versions": [
                 {
+                    "blob": "7a3c722fa734172fcc88c3804e0711932689dda4",
+                    "commit": "8fa3ac21f079119daad209d47f829e8225623a60",
+                    "date": "2026-12-01T22:20:39Z",
+                    "sourceSha": "815f8ac8",
+                    "commits": 1
+                },
+                {
                     "blob": "e0969fb633819161dee6809c701619e8c17e2486",
                     "commit": "3c1525a152f6d18b5b92e2d5f849243cf6ab347a",
                     "date": "2026-11-25T08:10:05Z",
@@ -5086,13 +5121,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
         "samples:cmp/lottie__lottie_spin#1": {
             "path": "renders/samples:cmp/lottie__lottie_spin_animated.png",
             "versions": [
+                {
+                    "blob": "b36cc7c98a08cc35540c01334d0f6c314b05d2c0",
+                    "commit": "8fa3ac21f079119daad209d47f829e8225623a60",
+                    "date": "2026-12-01T22:20:39Z",
+                    "sourceSha": "815f8ac8",
+                    "commits": 1
+                },
                 {
                     "blob": "b3366376e44eb2535066c01d74ab77172b17f94f",
                     "commit": "3c1525a152f6d18b5b92e2d5f849243cf6ab347a",
@@ -5108,9 +5150,9 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
-            "flapCount": 0
+            "flapCount": 1
         },
         "samples:cmp/svg__svg_badge": {
             "path": "renders/samples:cmp/svg__svg_badge.png",
