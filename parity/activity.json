@@ -1,11 +1,75 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-01T05:44:33.650Z",
+  "generatedAt": "2026-12-01T09:45:07.317Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "e48b025f54203f9d9f7de57661d60d8223c21151",
+        "subject": "chore(main): release 2.107.2 (#6803)",
+        "at": "2026-12-01T09:01:40Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "78385bf5168dfaecb931ba65f4e4fafcdac97e69",
+        "subject": "fix(deps): update grpc to v1.86.0 (#6810)",
+        "at": "2026-12-01T08:49:19Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "ed5a2853ea4752e14cfcf1063ba375e4eb4e7865",
+        "subject": "fix(gradle-plugin): skip SimulatorManagedDevice on KMP-Android modules (#6807)",
+        "at": "2026-12-01T08:23:07Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "75431f2a3781eee2a0ee1004440f205f19fe4c8e",
+        "subject": "ci: bump AdaptiveJetStream patch compileSdk to 37.1 (#6808)",
+        "at": "2026-12-01T08:15:56Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a331481fd627e83c2e63180f8004983ebce9abbd",
+        "subject": "fix(bundle): resolve an AAR's libs jars and Gradle module variants by their sha256 (#6806)",
+        "at": "2026-12-01T08:13:48Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "8e2ee9735ccb6ed13701314fb52191ff9a606331",
+        "subject": "fix(bundle): reuse a cached platform-classified jar (#6804)",
+        "at": "2026-12-01T07:45:03Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "86d2ccfe6c800d430952f25571499c153451f9d2",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.107.1 (#6805)",
+        "at": "2026-12-01T07:41:02Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b429331d1a32a8d3e252afacd102cebe086bb5e8",
+        "subject": "fix(bundle): resolve platform-classified jars by their recorded sha256 (#6802)",
+        "at": "2026-12-01T07:38:07Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "f6a13fde76419efefc2b9b886bf5d220b9f49764",
         "subject": "chore(main): release 2.107.1 (#6799)",
@@ -419,70 +483,6 @@
         "subject": "feat: add Wear OS global status bar support to simulator (#6738)",
         "at": "2026-11-27T21:14:26Z",
         "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a0a611e4b66a1ef675d578a58df931fb47cf05e4",
-        "subject": "fix(deps): update dependency com.android.tools.build:gradle to v9.5.2 (#6735)",
-        "at": "2026-11-27T16:47:28Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "80efe63f08933c834cffd5bab335bd170c7d628c",
-        "subject": "fix(deps): update dependency com.android.tools.emulator:proto to v32.5.2 (#6736)",
-        "at": "2026-11-27T16:46:22Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "04ebbcb72b9642d28dc9cb9266882f99490ca55d",
-        "subject": "chore(deps): update agp to v9.5.2 (#6734)",
-        "at": "2026-11-27T16:41:58Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "171b7ff78eaa13111c1da5894aa3c02ff9d8450b",
-        "subject": "fix(deps): update androidx-compose (#6724)",
-        "at": "2026-11-27T03:36:52Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2bccb0a0edb328382018be5181f006d635518da7",
-        "subject": "chore(renovate): skip compose-bom 2026.11 and compose 1.13 (#6728)",
-        "at": "2026-11-27T03:30:03Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3f35651bfff52f9129fab519eb0da3365bcb7710",
-        "subject": "chore(deps): update gradle to v9.9.2 (#6725)",
-        "at": "2026-11-27T03:18:34Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "aa9810027161254ef7b5323679d38f4d08a5480e",
-        "subject": "fix(deps): update dependency com.google.android.gms:play-services-basement to v18.12.1 (#6726)",
-        "at": "2026-11-27T03:08:51Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "67f362c89e791508124c1a88e841b7b5bbf789bb",
-        "subject": "chore(deps): bump the actions-minor group with 2 updates (#6721)",
-        "at": "2026-11-27T03:02:56Z",
-        "author": "dependabot[bot]",
         "previewIds": [],
         "components": []
       }
