@@ -1,11 +1,67 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-01T22:31:56.621Z",
+  "generatedAt": "2026-12-02T02:32:27.529Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "02a267b135324c7e40f3f8a4e92a0494f667176c",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.3.0 (#6824)",
+        "at": "2026-12-02T02:25:27Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "27029997ae10a750c09396cc382548724ce20ac7",
+        "subject": "fix(deps): update dependency com.github.luben:zstd-jni to v1.6.0-1 (#6823)",
+        "at": "2026-12-02T02:22:50Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f47c10708d87087920e5fde4ec713d5bbf226a2d",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.108.0 (#6822)",
+        "at": "2026-12-02T02:17:15Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "840bc4410a05bdcca30fdf319a9e8a8481362df3",
+        "subject": "chore(main): release 2.108.0 (#6817)",
+        "at": "2026-12-01T23:10:08Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "ed41adc7d437184df7218ffa7552ee07f0ed0706",
+        "subject": "chore: prune design evidence that nothing references (#6801)",
+        "at": "2026-12-01T23:09:12Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e14eeb485cba341e7ba2be3aed84310345cf43e6",
+        "subject": "fix(serve): forward explicit Linux Vulkan ICD env vars to rc-gpui-render children (#6820)",
+        "at": "2026-12-01T23:04:27Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "57f1892201506fd8a36b284fb5badb74ee8f5abe",
+        "subject": "feat(serve): add rust-gpui Remote Compose player backend and RcGpuiServerRenderer (#6819)",
+        "at": "2026-12-01T22:34:41Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "4d33031ef7735bf086ddd46da41945a547230f55",
         "subject": "chore(ci): update the design-artifacts export driver to v2.107.3 (#6818)",
@@ -426,62 +482,6 @@
         "sha": "f0fc495d669fc1fec4e4d70521d763edddd183b9",
         "subject": "fix(simulator): retarget R8 super calls to indirect superinterface defaults (#6758)",
         "at": "2026-11-28T12:55:47Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "44dc25f2a3194b08dd779f94df464ae8d4bd2348",
-        "subject": "fix(simulator): address Codex review findings for GMS Auth (#6750) (#6752)",
-        "at": "2026-11-28T12:25:43Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "69c5ccd8a2c1c9279866e87021a691c36a98a8fc",
-        "subject": "feat(simulator): run Rive apps, with a host librive-android and TextureView surfaces (#6753)",
-        "at": "2026-11-28T12:16:54Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8fa432340d3680aa284de7166e2cf7fd582c7f80",
-        "subject": "fix(simulator): join calendar visibility into instances and split AND selection clauses quote-awarely (#6756)",
-        "at": "2026-11-28T12:11:11Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2b0f49bd03eceeeb3c7da31d4798d4be1fb17fc5",
-        "subject": "fix(simulator): harden MediaStoreProvider selection/filenames and resolve CalendarContract.Instances (#6755)",
-        "at": "2026-11-28T11:58:48Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0bfd968fe67344d05ab6ea36b9fce3fa8abe68b2",
-        "subject": "feat(simulator): add MediaStore, CalendarProvider, Toast a11y events, appops, and test isolation (#6754)",
-        "at": "2026-11-28T11:45:24Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "777f37b0307152f7f85bad3daf0cfd93fa302bd3",
-        "subject": "feat(simulator): add modular GMS Auth & Identity simulation (:simulator-gms-auth) (#6750)",
-        "at": "2026-11-28T11:13:07Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "04267bba2956145b1693eb2559624881c8596152",
-        "subject": "fix(simulator): resolve APK converter and instrumentation runner bugs (#6745)",
-        "at": "2026-11-28T11:06:42Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
