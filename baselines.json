@@ -4,7 +4,7 @@
     "functionName": "InstallActivity",
     "module": "jetstream",
     "renderBasename": "activity__InstallActivity.png",
-    "sha256": "6d63bf597da49075a10d936f1c41506bbaf13c06369e4df8566f0592fc981bfa",
+    "sha256": "8045ef33d0ef7dca1b6cbcc499dff8db74a340b649329376d7c9975f0674c2e7",
     "sourceFile": null
   },
   "jetstream/activity__MainActivity": {
@@ -20,7 +20,7 @@
     "functionName": "BackButtonScreenshot",
     "module": "jetstream",
     "renderBasename": "BackButtonScreenshot-2e667f37.png",
-    "sha256": "cc2289a5b796b4c5b3c3ca4db6c08603f788fd0a271f4e42cfb4e4c259e4fce3",
+    "sha256": "c2a024767bee02f5e6783562ff02d66f82f5ad1a764cec9d080a08a21885d031",
     "sourceFile": "src/screenshotTest/kotlin/com/google/jetstream/presentation/components/ComponentScreenshotTests.kt"
   },
   "jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.ErrorScreenshot": {
@@ -28,7 +28,7 @@
     "functionName": "ErrorScreenshot",
     "module": "jetstream",
     "renderBasename": "ErrorScreenshot-a461ee2b.png",
-    "sha256": "f26933744b0e0b18f5d211dcbb04b3d910b69b9de9b9b20faf695153f9378c77",
+    "sha256": "14b27ac80610c6e7fce30602ae0b74af52c42d06036df2b55872bbc27cea1a4a",
     "sourceFile": "src/screenshotTest/kotlin/com/google/jetstream/presentation/components/ComponentScreenshotTests.kt"
   },
   "jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.LoadingScreenshot": {
@@ -36,7 +36,7 @@
     "functionName": "LoadingScreenshot",
     "module": "jetstream",
     "renderBasename": "LoadingScreenshot-f25393a3.png",
-    "sha256": "b46cd46be81ed735254e0c72396904275b5254d558563c807fcf83eaa59830a8",
+    "sha256": "d1bd73fd9a54a3d09845c572d29bf684e6ce20e94a43f81c2f182c6341605063",
     "sourceFile": "src/screenshotTest/kotlin/com/google/jetstream/presentation/components/ComponentScreenshotTests.kt"
   },
   "jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.MovieCardScreenshot": {
@@ -44,7 +44,7 @@
     "functionName": "MovieCardScreenshot",
     "module": "jetstream",
     "renderBasename": "MovieCardScreenshot-fb65058f.png",
-    "sha256": "dc55ea53557aebb9a5e38f00bbc936ccc4d64106758dbda54eb73a469d225b2b",
+    "sha256": "4fc4ba88a9caa55a5a5482e7429ac1b0fa9dbf2fc89c9f3137a1d78d9f548c91",
     "sourceFile": "src/screenshotTest/kotlin/com/google/jetstream/presentation/components/ComponentScreenshotTests.kt"
   },
   "jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.RequestFullSpaceModeItemPreview": {
@@ -52,7 +52,7 @@
     "functionName": "RequestFullSpaceModeItemPreview",
     "module": "jetstream",
     "renderBasename": "RequestFullSpaceModeItemPreview-3e8b248b.png",
-    "sha256": "2a202b7116c8803a4e40facbca0f6a71e08bfe56acc3affc2d78876eadac12bf",
+    "sha256": "e4712942cf2f9ea06fa24f033971752d5f6d8e55079e29c269438bcb2864dbbe",
     "sourceFile": "src/screenshotTest/kotlin/com/google/jetstream/presentation/components/ComponentScreenshotTests.kt"
   },
   "jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.TopAppBarPreview": {
@@ -60,7 +60,7 @@
     "functionName": "TopAppBarPreview",
     "module": "jetstream",
     "renderBasename": "TopAppBarPreview-e829f20f.png",
-    "sha256": "8800cb69c2a51a39f3e20215ee73cac833f14b9ce986b1dafa41d8bc70e12357",
+    "sha256": "94155c039131459b031bea0fb086f40251acbe028d869164ffbd3f741df6a715",
     "sourceFile": "src/screenshotTest/kotlin/com/google/jetstream/presentation/components/ComponentScreenshotTests.kt"
   },
   "jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.UserAvatarScreenshot": {
@@ -68,7 +68,7 @@
     "functionName": "UserAvatarScreenshot",
     "module": "jetstream",
     "renderBasename": "UserAvatarScreenshot-78eb7cfa.png",
-    "sha256": "4ead366797c2cb8860685ad7493094729d73a7751b8c094af1df352d9699e990",
+    "sha256": "224d8ea71c557ff43515c9e3d06682276739489ee531a07095be2de3ed15b329",
     "sourceFile": "src/screenshotTest/kotlin/com/google/jetstream/presentation/components/ComponentScreenshotTests.kt"
   },
   "jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.WatchNowButtonScreenshot": {
@@ -76,7 +76,7 @@
     "functionName": "WatchNowButtonScreenshot",
     "module": "jetstream",
     "renderBasename": "WatchNowButtonScreenshot-e9418688.png",
-    "sha256": "d9ed843b0491b76582df163c3727fdf9eba55a0a00519e4cf8ea6e86b9a3aadf",
+    "sha256": "fc96a1bb7c4edd2d553b4ab558126bc3d942dc7bc645a3cee5f5fce0cfd5b409",
     "sourceFile": "src/screenshotTest/kotlin/com/google/jetstream/presentation/components/ComponentScreenshotTests.kt"
   },
   "jetstream/com.google.jetstream.presentation.screens.ScreenScreenshotTestsKt.CategoriesScreenScreenshot_Auto": {
@@ -516,7 +516,7 @@
     "functionName": "CategoriesScreenFoldablePreview",
     "module": "jetstream",
     "renderBasename": "CategoriesScreenFoldablePreview_Foldable-f93c7023.png",
-    "sha256": "9f73ec9828897aa4ea324e0491fb749bb1d6c7c5165d6c58dda278f7f1a41dcd",
+    "sha256": "158104ee4a2d14d1df710e09b0e2bca3fc270e2b733648a597db90a1d9892b65",
     "sourceFile": "src/main/java/com/google/jetstream/presentation/screens/categories/CategoriesScreen.kt"
   },
   "jetstream/com.google.jetstream.presentation.screens.categories.CategoriesScreenKt.CategoriesScreenPhonePreview_Phone": {
@@ -524,7 +524,7 @@
     "functionName": "CategoriesScreenPhonePreview",
     "module": "jetstream",
     "renderBasename": "CategoriesScreenPhonePreview_Phone-b61f82e7.png",
-    "sha256": "6f0d122e8d8884b7be26db475642e328c3e7b9a91b5423cf385c4a928abc525d",
+    "sha256": "5e9912d6e94822b4c5bada1faa7663ab4944ba97c1c603884959e1b79a5805bc",
     "sourceFile": "src/main/java/com/google/jetstream/presentation/screens/categories/CategoriesScreen.kt"
   },
   "jetstream/com.google.jetstream.presentation.screens.categories.CategoriesScreenKt.CategoriesScreenTvPreview_TV": {
@@ -532,7 +532,7 @@
     "functionName": "CategoriesScreenTvPreview",
     "module": "jetstream",
     "renderBasename": "CategoriesScreenTvPreview_TV-84b7a6e7.png",
-    "sha256": "1fe07f77156e336ed7f7ba7c657443c7d8a397f6e4b4e7a41e68b783270568e2",
+    "sha256": "1a5eaf01bfbebd7e2911b4575796fd7620bc9dacbac8f8a68e1bdeaf00fd0d58",
     "sourceFile": "src/main/java/com/google/jetstream/presentation/screens/categories/CategoriesScreen.kt"
   },
   "jetstream/com.google.jetstream.presentation.screens.profile.ProfileScreenKt.ProfileScreenFoldablePreview_Foldable": {
@@ -876,7 +876,7 @@
     "functionName": "AccountsSection",
     "module": "jetstream",
     "renderBasename": "AccountsSection_TV-bb442978.png",
-    "sha256": "541baf339b15330351e36e33010d5e78a2721d2286b3d9a38df145a97c4aa483",
+    "sha256": "dfa434675992f4e88bac51ae176bf02e5347685fefc85e6dcd4b75b43c84a28d",
     "sourceFile": "src/main/java/com/google/jetstream/presentation/screens/profile/compoents/AccountsSection.kt"
   },
   "jetstream/com.google.jetstream.presentation.screens.profile.compoents.AccountsSectionKt.SingleColumnAccountPreview_Foldable": {
@@ -1020,7 +1020,7 @@
     "functionName": "MediaPlayerMainFramePreviewLayoutOnPhone",
     "module": "jetstream",
     "renderBasename": "MediaPlayerMainFramePreviewLayoutOnPhone_Phone-06686cec.png",
-    "sha256": "71ebcec58f547181eff4d15ec512266b5a6956254fa3044f1683fbd13467658a",
+    "sha256": "b19618f3aeffb4b4a238556a408ec1f156ba23518543b9a2edb5d13d71609c45",
     "sourceFile": "src/main/java/com/google/jetstream/presentation/screens/videoPlayer/components/VideoPlayerMainFrame.kt"
   },
   "jetstream/com.google.jetstream.presentation.screens.videoPlayer.components.VideoPlayerMainFrameKt.MediaPlayerMainFramePreviewLayoutWithoutMore_tv_4k": {
@@ -1028,7 +1028,7 @@
     "functionName": "MediaPlayerMainFramePreviewLayoutWithoutMore",
     "module": "jetstream",
     "renderBasename": "MediaPlayerMainFramePreviewLayoutWithoutMore_tv_4k-4a18c67b.png",
-    "sha256": "891f244471885d86b869660988c4e02467c5750f6f66f645302137b7dab29dfb",
+    "sha256": "865c0a3e4dc721640c363c9020c7ed925ab3934dbfc2b6300dcadda9b0d6a7cf",
     "sourceFile": "src/main/java/com/google/jetstream/presentation/screens/videoPlayer/components/VideoPlayerMainFrame.kt"
   },
   "jetstream/com.google.jetstream.presentation.screens.videoPlayer.components.VideoPlayerMainFrameKt.MediaPlayerMainFramePreviewLayout_tv_4k": {
@@ -1036,7 +1036,7 @@
     "functionName": "MediaPlayerMainFramePreviewLayout",
     "module": "jetstream",
     "renderBasename": "MediaPlayerMainFramePreviewLayout_tv_4k-8631b36a.png",
-    "sha256": "80a1a0a671d7069d93b9a8735527cd63cbb4da761ffde5e7aa2ab71c0e47fc0e",
+    "sha256": "64b1a3f08f663e7e54f219dddfdcdef809c30fa8b29e98534f0b980e6e197935",
     "sourceFile": "src/main/java/com/google/jetstream/presentation/screens/videoPlayer/components/VideoPlayerMainFrame.kt"
   },
   "jetstream/com.google.jetstream.presentation.screens.videoPlayer.components.VideoPlayerMediaTitleKt.VideoPlayerMediaTitlePreviewAd_Ads": {
@@ -1092,7 +1092,7 @@
     "functionName": "VideoPlayerOverlayPreviewForPhone",
     "module": "jetstream",
     "renderBasename": "VideoPlayerOverlayPreviewForPhone_Phone-7133c714.png",
-    "sha256": "6d40057761beef034988fbdb7fad147d77174b781f113e974db15db65a837cad",
+    "sha256": "9c85f1c2aab03e9e47525631bd157c77a7cf82ba66d36be6f9952db6ec24fca9",
     "sourceFile": "src/main/java/com/google/jetstream/presentation/screens/videoPlayer/components/VideoPlayerOverlay.kt"
   },
   "jetstream/com.google.jetstream.presentation.screens.videoPlayer.components.VideoPlayerOverlayKt.VideoPlayerOverlayPreview_tv_4k": {
@@ -1100,7 +1100,7 @@
     "functionName": "VideoPlayerOverlayPreview",
     "module": "jetstream",
     "renderBasename": "VideoPlayerOverlayPreview_tv_4k-e715e4d3.png",
-    "sha256": "993af1928b66a2b214c87e03b45c639203c8135fa0da4a747aa6931da6e20b2e",
+    "sha256": "9fe0f5458d163a8a6ed6b3c1f3b57128a0cc5b0dff83da0640cc2a8ce369bbe2",
     "sourceFile": "src/main/java/com/google/jetstream/presentation/screens/videoPlayer/components/VideoPlayerOverlay.kt"
   },
   "jetstream/com.google.jetstream.presentation.xr.SpatialJetStreamPreviewsKt.JetStreamSpatialStackPreview": {
