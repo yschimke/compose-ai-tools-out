@@ -6981,8 +6981,8 @@
     "org.jetbrains.compose.material3:material3",
     "androidx.compose.material3.adaptive:adaptive (planned)"
   ],
-  "renderer": "compose-preview 2.108.1-SNAPSHOT",
-  "generatedAt": "2026-12-02T02:32:21.117Z",
+  "renderer": "compose-preview 2.108.2-SNAPSHOT",
+  "generatedAt": "2026-12-02T07:35:21.721Z",
   "display": {
     "hero": "Template/AppScaffold"
   },
