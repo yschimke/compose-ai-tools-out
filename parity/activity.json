@@ -1,11 +1,83 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-02T07:33:25.578Z",
+  "generatedAt": "2026-12-02T22:04:33.825Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "8a06c7e7fbfc20928851f5cd38d1b61c96d201bc",
+        "subject": "chore(main): release 2.109.0 (#6827)",
+        "at": "2026-12-02T21:31:11Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "6140b73158ac3093ee99b78d44f20ab5720258a1",
+        "subject": "fix(deps): update dependency com.android.tools.emulator:proto to v32.5.3 (#6836)",
+        "at": "2026-12-02T21:24:33Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "dafb9769cc6d4cbe27d55914eca0ef49f794b0e7",
+        "subject": "fix(deps): update agp to v9.5.3 (#6834)",
+        "at": "2026-12-02T21:22:19Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "ec104ea0b1977ddb6b1d2839f647a465248166ad",
+        "subject": "fix(render-host): read only daemon outputs inside the session's workspace (#6833)",
+        "at": "2026-12-02T21:13:45Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c3c96461ddceedc78e4f9aee92eacd185f3b7e28",
+        "subject": "fix(deps): update ktor to v3.6.2 (#6832)",
+        "at": "2026-12-02T12:54:09Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "5ae0a64703d11bf463b8c571dbb002f2721e4926",
+        "subject": "docs(site): upgrade preview.coo.ee/start/ into suite marketing hub (#6830)",
+        "at": "2026-12-02T12:40:17Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "74946d6637b70933cedd4ea7df6474875fb6e270",
+        "subject": "feat(cli): forward server/simulator without auto-downloading, drop serve-wasm fork and moved docs (#6829)",
+        "at": "2026-12-02T08:51:03Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "dc1062bb664a840889c9b0813b16000ab1c93b3d",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.108.1 (#6828)",
+        "at": "2026-12-02T07:47:21Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c2fe932f531ef590ed6aefc487eecaf1bac9f7b7",
+        "subject": "fix(bundle): remember a coordinate no repository serves matching bytes for (#6826)",
+        "at": "2026-12-02T07:42:26Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "3c71bd1fd8be3c94a4d9c0ac2c5cd2dd63b83af2",
         "subject": "chore(main): release 2.108.1 (#6825)",
@@ -410,78 +482,6 @@
         "sha": "01f5e389e560cb95d0270ccd3696a9f11b73923d",
         "subject": "chore(cli): stop forwarding lib-daemon-android to standalone android-simulator (#6773)",
         "at": "2026-11-28T16:05:29Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b048049e0a113138086d1215b893a73550666c14",
-        "subject": "feat(gradle-plugin): add AGP Compose Preview Screenshot Testing interop (#6757)",
-        "at": "2026-11-28T15:38:19Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "faa12a4baacf968658d15f78efb6bdaddc00a44e",
-        "subject": "ci: run the Simulator smoke on a built android-simulator, and fix CliRouterTest after the move (#6772)",
-        "at": "2026-11-28T15:28:05Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "64975a7ff76cde8eec2335b419bf3d8ee643d9db",
-        "subject": "chore: remove samples/rive, now in yschimke/android-simulator (#6771)",
-        "at": "2026-11-28T15:27:52Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f5a755ef1093ee895c5f153e85036052882b4d01",
-        "subject": "fix(simulator): address #6769 review findings for DWF sidecars, dwf-runtime offline mode, and host-natives watcher (#6770)",
-        "at": "2026-11-28T14:50:38Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "db451e1a0f7da93e8afc0316aea0cd549de71ca1",
-        "subject": "refactor(simulator): move simulator modules to yschimke/android-simulator (#6769)",
-        "at": "2026-11-28T14:46:35Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "86cb0ac3d50df045fe512937c7b3411839f7d434",
-        "subject": "feat(simulator): add modular Firebase emulator and local IPC support (#6748)",
-        "at": "2026-11-28T14:12:13Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d302c6add6da7ed66860cbc18ebf4e78276126da",
-        "subject": "fix(simulator): preserve Skiko native provisioning in ApkDwfCompilerMain (#6763)",
-        "at": "2026-11-28T14:08:55Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d4a651b8344f9569df97d1ab8c72cf32d08acc9d",
-        "subject": "fix(simulator): Rive host build on glibc 2.28, and its Compose API fails cleanly (#6760)",
-        "at": "2026-11-28T14:07:10Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f84ee3a442c50d8b21bbdfa415753d474304f02f",
-        "subject": "refactor(simulator): extract :simulator-cli module from :cli (#6761)",
-        "at": "2026-11-28T13:37:25Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
