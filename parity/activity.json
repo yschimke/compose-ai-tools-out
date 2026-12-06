@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-04T20:51:21.208Z",
+  "generatedAt": "2026-12-06T13:49:51.047Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "06c2e76fb9240ca9fc7ee274873b855886afee24",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.6.0 (#6851)",
+        "at": "2026-12-06T13:43:00Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "0833fa3ee4f2ed73c70c2a4f78aa1b9d7dd01237",
         "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.5.2 (#6850)",
@@ -475,14 +483,6 @@
         "subject": "fix(bundle): verify every Maven coordinate a live bundle executes (#6790)",
         "at": "2026-11-30T09:48:25Z",
         "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ea73ca345fb5228d8b467cf39a6a381eb0e20346",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.106.0 (#6788)",
-        "at": "2026-11-30T09:36:27Z",
-        "author": "renovate[bot]",
         "previewIds": [],
         "components": []
       }
