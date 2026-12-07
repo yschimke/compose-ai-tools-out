@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-06T13:49:51.047Z",
+  "generatedAt": "2026-12-07T06:25:21.932Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "7cb267217a83631be225abab80d1cf1bdb0b8a7a",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.109.1 (#6854)",
+        "at": "2026-12-07T03:18:17Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "5d9d92cf378f6821e25c7a4368c8f1815d29f33e",
+        "subject": "fix(deps): update ktfmt to v0.29.0 (#6852)",
+        "at": "2026-12-06T21:35:20Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "6dae4c57b2e01c302f0ae2cd2c8f8fef668e46d0",
+        "subject": "chore(main): release 2.109.1 (#6843)",
+        "at": "2026-12-06T21:19:30Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "06c2e76fb9240ca9fc7ee274873b855886afee24",
         "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.6.0 (#6851)",
@@ -458,30 +482,6 @@
         "sha": "6331efa3d367f28d64168c347e710f6062b1ed34",
         "subject": "fix(bundle): keep searching repositories after a strict mismatch (#6791)",
         "at": "2026-11-30T10:04:19Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "47996306fa27e807b0ce5997888ab8991492d0e1",
-        "subject": "feat(cli): compose-render shared options: positional previews, -o, -v/-vv, one exit-code table (#6789)",
-        "at": "2026-11-30T09:59:31Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f71a8da1817b98dbac5ba28ca71f57a6685804b2",
-        "subject": "fix(render-host): give render children an allowlisted environment (#6787)",
-        "at": "2026-11-30T09:49:24Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "92cfb26721e5fde85632b331df2392107b66d74c",
-        "subject": "fix(bundle): verify every Maven coordinate a live bundle executes (#6790)",
-        "at": "2026-11-30T09:48:25Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
