@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-08T09:28:45.087Z",
+  "generatedAt": "2026-12-08T10:26:32.067Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "1f55ee77ef319cb39e6a4ae10082d4d047091aab",
+        "subject": "chore(main): release 2.109.2 (#6853)",
+        "at": "2026-12-08T09:57:21Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "b32c107d547551293fcb1661e71bd5c70f7440df",
         "subject": "fix(deps): update rc-players-bom to v4.7.0 and Remote Compose to 1.0.0-alpha25 (#6862)",
@@ -474,14 +482,6 @@
         "sha": "e0d9fdeb6d76e5fa06b3f5ea3777c5a7fd8fad3b",
         "subject": "chore(ci): update the design-artifacts export driver to v2.107.0 (#6800)",
         "at": "2026-12-01T03:12:22Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f3d85c7b25a9637962b9c680c389968e7fe6ffb0",
-        "subject": "fix(deps): update dependency com.github.luben:zstd-jni to v1.5.7-29 (#6798)",
-        "at": "2026-12-01T03:09:06Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
