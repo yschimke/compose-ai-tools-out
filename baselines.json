@@ -3556,7 +3556,7 @@
     "functionName": "RemoteCube3dSpinningPreview",
     "module": "samples:remotecompose",
     "renderBasename": "RemoteCube3dSpinningPreview-f9f041e1.gif",
-    "sha256": "57c98698ad708ebb5c52f9aaa53b9c1f0e089b8d400af2d7671a174df56fd3f4",
+    "sha256": "6ab9979fa0a0c47625338f25a669d0a269e4cd114e04bbbef9a30949c11b35bd",
     "sourceFile": "src/main/kotlin/com/example/sampleremotecompose/Previews.kt"
   },
   "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteIndeterminateCircularProgressIndicatorEmbeddedPreview": {
@@ -3588,7 +3588,7 @@
     "functionName": "RemoteTexturedCubeInteractionPreview",
     "module": "samples:remotecompose",
     "renderBasename": "RemoteTexturedCubeInteractionPreview-73417cf7.png",
-    "sha256": "50923e95d407f7b985b7e6d33762233db2e9ae59792547a62c8b7ba00d740769",
+    "sha256": "99459f112afd99fad4ea54eb491f494cdee6a36271769578fbeccd517cfd2929",
     "sourceFile": "src/main/kotlin/com/example/sampleremotecompose/Previews.kt"
   },
   "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteTexturedCubeInteractionPreview#1": {
@@ -3596,7 +3596,7 @@
     "functionName": "RemoteTexturedCubeInteractionPreview",
     "module": "samples:remotecompose",
     "renderBasename": "RemoteTexturedCubeInteractionPreview-73417cf7.gif",
-    "sha256": "52b7c6f74899a1dbf96c2582ca438b4baa055fb40dec7ce5a13fdae3831d236f",
+    "sha256": "830723614b0a338a707e78e133f4132bf0d787e8237811f0dbd7c87aa264512c",
     "sourceFile": "src/main/kotlin/com/example/sampleremotecompose/Previews.kt"
   },
   "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteTexturedCubePreview": {
@@ -3604,7 +3604,7 @@
     "functionName": "RemoteTexturedCubePreview",
     "module": "samples:remotecompose",
     "renderBasename": "RemoteTexturedCubePreview-3d91fa07.png",
-    "sha256": "50923e95d407f7b985b7e6d33762233db2e9ae59792547a62c8b7ba00d740769",
+    "sha256": "99459f112afd99fad4ea54eb491f494cdee6a36271769578fbeccd517cfd2929",
     "sourceFile": "src/main/kotlin/com/example/sampleremotecompose/Previews.kt"
   },
   "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteWallCardPreview": {
