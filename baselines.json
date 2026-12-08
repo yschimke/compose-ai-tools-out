@@ -3484,7 +3484,7 @@
     "functionName": "Remote theme colours",
     "module": "samples:remotecompose",
     "renderBasename": "colorcatalog__Remote_theme.png",
-    "sha256": "0b38ceef8b16343d48862666fe4ec39ff9c59d79e374dbff47e769cd8ba21c38",
+    "sha256": "240ef9f1ef7d78a1178c5d606457e0fef0bb4aefc5429908b88ea67708f21de7",
     "sourceFile": null
   },
   "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteAnimatedCircularProgressIndicatorEmbeddedPreview": {
@@ -3628,7 +3628,7 @@
     "functionName": "Remote theme shapes",
     "module": "samples:remotecompose",
     "renderBasename": "shapecatalog__Remote_theme.png",
-    "sha256": "0b38ceef8b16343d48862666fe4ec39ff9c59d79e374dbff47e769cd8ba21c38",
+    "sha256": "30f386288a677337d7ff6277bfd5b1ff215c9899019343c78e7bd3ded459dc41",
     "sourceFile": null
   },
   "samples:remotecompose/typographycatalog__Remote_theme": {
@@ -3636,7 +3636,7 @@
     "functionName": "Remote theme type styles",
     "module": "samples:remotecompose",
     "renderBasename": "typographycatalog__Remote_theme.png",
-    "sha256": "7c072ce47dad303dc4a34344e0c604e57432bf6c329514f94189103885e0413c",
+    "sha256": "de87ad64e7f82ae120fc0e0ba2743d6da51707b63f2946aa98b3c95976c922fb",
     "sourceFile": null
   },
   "samples:remotecompose/wearthemecatalog__Remote_Coral": {
