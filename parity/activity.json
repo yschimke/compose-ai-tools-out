@@ -1,11 +1,59 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-07T06:25:21.932Z",
+  "generatedAt": "2026-12-08T09:28:45.087Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "b32c107d547551293fcb1661e71bd5c70f7440df",
+        "subject": "fix(deps): update rc-players-bom to v4.7.0 and Remote Compose to 1.0.0-alpha25 (#6862)",
+        "at": "2026-12-08T09:17:35Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3d48c952b9f9b98e08f7bdd83d00d925757419d4",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.4 (#6863)",
+        "at": "2026-12-08T09:16:00Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a7ba2a653b4b94832a9d65bf78f1a5386ed948c7",
+        "subject": "chore(renovate): hold rc-players-bom below 4.7.0 (#6861)",
+        "at": "2026-12-08T03:37:12Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "49f704bb3c70ef8b52bdf11706164c3442e45b23",
+        "subject": "chore(deps): bump gacts/gitleaks from 1.3.3 to 1.4.0 in the actions-minor group (#6856)",
+        "at": "2026-12-08T03:08:17Z",
+        "author": "dependabot[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "7636708c8065c8bead17b645a4a0a1cc48397ca5",
+        "subject": "ci: handle Maven Central 429s in maven-readiness and skip superseded drafts in sweeper (#6858)",
+        "at": "2026-12-07T20:41:25Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "1d881e30a16dd350ddbbc453f16b71f72430df6f",
+        "subject": "fix(deps): update roborazzi to v1.80.0 (#6857)",
+        "at": "2026-12-07T10:56:15Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "7cb267217a83631be225abab80d1cf1bdb0b8a7a",
         "subject": "chore(ci): update the design-artifacts export driver to v2.109.1 (#6854)",
@@ -435,54 +483,6 @@
         "subject": "fix(deps): update dependency com.github.luben:zstd-jni to v1.5.7-29 (#6798)",
         "at": "2026-12-01T03:09:06Z",
         "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "096fc9926a3f2403d143e89bec02396ffe89a85d",
-        "subject": "chore(deps): bump the actions-minor group with 3 updates (#6793)",
-        "at": "2026-12-01T03:03:25Z",
-        "author": "dependabot[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "31678a104a183b2eb6feb03ed322b2b73c3bf7cd",
-        "subject": "chore(main): release 2.107.0 (#6792)",
-        "at": "2026-11-30T22:24:50Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e38c6fe33867e2b83fd2da30ad82aedb86a68058",
-        "subject": "fix(render-host): no live lane when the render runner is not there (#6797)",
-        "at": "2026-11-30T21:59:39Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0da59aaf6154f74f95c414ac57c0b6219467eec9",
-        "subject": "fix(deps): update dependency org.conscrypt:conscrypt-android to v2.10.0 (#6796)",
-        "at": "2026-11-30T21:37:03Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f6d80f35aad0e969819934a30dadf887ef5801ff",
-        "subject": "feat(render-host): run live catalog daemons in the render-run guest (#6795)",
-        "at": "2026-11-30T21:29:27Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6331efa3d367f28d64168c347e710f6062b1ed34",
-        "subject": "fix(bundle): keep searching repositories after a strict mismatch (#6791)",
-        "at": "2026-11-30T10:04:19Z",
-        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       }
