@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "3443ee7688bd9c8ef9e3fce48f0f2f13a262d538",
+    "generatedFrom": "4ffe8a9021704a4a27de82089c983a831112b616",
     "previews": {
         "samples:android-alpha/com.example.samplealpha.FocusRingPreviewsKt.FocusOverlayPreview_Focus Overlay": {
             "path": "renders/samples:android-alpha/FocusOverlayPreview_Focus_Overlay-30b93fa8.png",
@@ -7141,6 +7141,13 @@
             "path": "renders/samples:remotecompose/RemoteCube3dSpinningPreview-f9f041e1.gif",
             "versions": [
                 {
+                    "blob": "d6e2899aa394cf0629d063975d77a12744ed1f27",
+                    "commit": "4ffe8a9021704a4a27de82089c983a831112b616",
+                    "date": "2026-12-08T09:59:16Z",
+                    "sourceSha": "b32c107d",
+                    "commits": 1
+                },
+                {
                     "blob": "c6a0ffa922196caf5479cdfc5f866b2db3c392fe",
                     "commit": "93bbe4c22e5a5d8c1835e80c6ab07efcd958be60",
                     "date": "2026-11-24T14:00:26Z",
@@ -7148,7 +7155,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -7201,6 +7208,13 @@
             "path": "renders/samples:remotecompose/RemoteTexturedCubeInteractionPreview-73417cf7.png",
             "versions": [
                 {
+                    "blob": "13135aafe5cd544044284a48f6e105b433697b8f",
+                    "commit": "4ffe8a9021704a4a27de82089c983a831112b616",
+                    "date": "2026-12-08T09:59:16Z",
+                    "sourceSha": "b32c107d",
+                    "commits": 1
+                },
+                {
                     "blob": "6d0753f3fad8763ca460220e5b18b5be95860c35",
                     "commit": "93bbe4c22e5a5d8c1835e80c6ab07efcd958be60",
                     "date": "2026-11-24T14:00:26Z",
@@ -7208,13 +7222,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteTexturedCubeInteractionPreview#1": {
             "path": "renders/samples:remotecompose/RemoteTexturedCubeInteractionPreview-73417cf7.gif",
             "versions": [
+                {
+                    "blob": "1047dbc3b84b0bb839a4295c4f65c56090441b80",
+                    "commit": "4ffe8a9021704a4a27de82089c983a831112b616",
+                    "date": "2026-12-08T09:59:16Z",
+                    "sourceSha": "b32c107d",
+                    "commits": 1
+                },
                 {
                     "blob": "79c212d07c1675155473e634a375cf4af9ae2bba",
                     "commit": "93bbe4c22e5a5d8c1835e80c6ab07efcd958be60",
@@ -7223,13 +7244,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteTexturedCubePreview": {
             "path": "renders/samples:remotecompose/RemoteTexturedCubePreview-3d91fa07.png",
             "versions": [
+                {
+                    "blob": "13135aafe5cd544044284a48f6e105b433697b8f",
+                    "commit": "4ffe8a9021704a4a27de82089c983a831112b616",
+                    "date": "2026-12-08T09:59:16Z",
+                    "sourceSha": "b32c107d",
+                    "commits": 1
+                },
                 {
                     "blob": "6d0753f3fad8763ca460220e5b18b5be95860c35",
                     "commit": "93bbe4c22e5a5d8c1835e80c6ab07efcd958be60",
@@ -7238,7 +7266,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
