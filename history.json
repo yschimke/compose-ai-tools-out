@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "8fa3ac21f079119daad209d47f829e8225623a60",
+    "generatedFrom": "3443ee7688bd9c8ef9e3fce48f0f2f13a262d538",
     "previews": {
         "samples:android-alpha/com.example.samplealpha.FocusRingPreviewsKt.FocusOverlayPreview_Focus Overlay": {
             "path": "renders/samples:android-alpha/FocusOverlayPreview_Focus_Overlay-30b93fa8.png",
@@ -6999,6 +6999,13 @@
             "path": "renders/samples:remotecompose/colorcatalog__Remote_theme.png",
             "versions": [
                 {
+                    "blob": "32c5cbe9535f6b50f985b50b7f085268e0f279f9",
+                    "commit": "3443ee7688bd9c8ef9e3fce48f0f2f13a262d538",
+                    "date": "2026-12-08T09:36:21Z",
+                    "sourceSha": "3d48c952",
+                    "commits": 1
+                },
+                {
                     "blob": "d692f1bd9d0f24259980160311af62995abd0260",
                     "commit": "93bbe4c22e5a5d8c1835e80c6ab07efcd958be60",
                     "date": "2026-11-24T14:00:26Z",
@@ -7006,7 +7013,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -7269,6 +7276,13 @@
             "path": "renders/samples:remotecompose/shapecatalog__Remote_theme.png",
             "versions": [
                 {
+                    "blob": "cd0f90c08c1ef4251d5eb5df02280629021e4be5",
+                    "commit": "3443ee7688bd9c8ef9e3fce48f0f2f13a262d538",
+                    "date": "2026-12-08T09:36:21Z",
+                    "sourceSha": "3d48c952",
+                    "commits": 1
+                },
+                {
                     "blob": "d692f1bd9d0f24259980160311af62995abd0260",
                     "commit": "93bbe4c22e5a5d8c1835e80c6ab07efcd958be60",
                     "date": "2026-11-24T14:00:26Z",
@@ -7276,13 +7290,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples:remotecompose/typographycatalog__Remote_theme": {
             "path": "renders/samples:remotecompose/typographycatalog__Remote_theme.png",
             "versions": [
+                {
+                    "blob": "55808c9c0a4566e14f178a426c6dcf6c538c0407",
+                    "commit": "3443ee7688bd9c8ef9e3fce48f0f2f13a262d538",
+                    "date": "2026-12-08T09:36:21Z",
+                    "sourceSha": "3d48c952",
+                    "commits": 1
+                },
                 {
                     "blob": "cd2ee25e316afb85ead3f9947b9120c92834921f",
                     "commit": "93bbe4c22e5a5d8c1835e80c6ab07efcd958be60",
@@ -7291,7 +7312,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
