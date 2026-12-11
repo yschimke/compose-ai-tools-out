@@ -1,11 +1,51 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-08T10:26:32.067Z",
+  "generatedAt": "2026-12-11T03:17:18.050Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "03bb76122d3f48620a337ece055d9dbac24350aa",
+        "subject": "chore(deps): bump the actions-minor group across 1 directory with 3 updates (#6869)",
+        "at": "2026-12-11T03:06:28Z",
+        "author": "dependabot[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "716fca1ad2473f63953e92aaea287fed6c167125",
+        "subject": "fix(deps): update roborazzi to v1.81.0 (#6875)",
+        "at": "2026-12-10T06:48:19Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2e44d613a12c21e3accb8b3bca09206d95ef5aae",
+        "subject": "fix(deps): update androidx to v1.0.0-alpha23 (#6871)",
+        "at": "2026-12-09T23:45:42Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3861fad8c91b4f140c50a2acbfb2ab427f51e630",
+        "subject": "fix(deps): update dependency org.checkerframework:checker-qual to v4.5.0 (#6867)",
+        "at": "2026-12-08T19:56:38Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "795c9fe127802ca7e21477cc3dd01e57ffbcba38",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.109.2 (#6865)",
+        "at": "2026-12-08T10:51:18Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "1f55ee77ef319cb39e6a4ae10082d4d047091aab",
         "subject": "chore(main): release 2.109.2 (#6853)",
@@ -443,46 +483,6 @@
         "subject": "fix(bundle): resolve an AAR's libs jars and Gradle module variants by their sha256 (#6806)",
         "at": "2026-12-01T08:13:48Z",
         "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8e2ee9735ccb6ed13701314fb52191ff9a606331",
-        "subject": "fix(bundle): reuse a cached platform-classified jar (#6804)",
-        "at": "2026-12-01T07:45:03Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "86d2ccfe6c800d430952f25571499c153451f9d2",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.107.1 (#6805)",
-        "at": "2026-12-01T07:41:02Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b429331d1a32a8d3e252afacd102cebe086bb5e8",
-        "subject": "fix(bundle): resolve platform-classified jars by their recorded sha256 (#6802)",
-        "at": "2026-12-01T07:38:07Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f6a13fde76419efefc2b9b886bf5d220b9f49764",
-        "subject": "chore(main): release 2.107.1 (#6799)",
-        "at": "2026-12-01T05:27:05Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e0d9fdeb6d76e5fa06b3f5ea3777c5a7fd8fad3b",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.107.0 (#6800)",
-        "at": "2026-12-01T03:12:22Z",
-        "author": "renovate[bot]",
         "previewIds": [],
         "components": []
       }
