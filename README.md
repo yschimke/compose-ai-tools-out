@@ -56,7 +56,7 @@ dark scheme.
 | Library | `org.jetbrains.compose.material3:material3`<br>`androidx.compose.material3.adaptive:adaptive (planned)` |
 | Renderer | compose-preview 2.109.3-SNAPSHOT |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-08 |
+| Generated | 2026-12-11 |
 
 ## Components by group
 
