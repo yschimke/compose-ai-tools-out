@@ -501,34 +501,6 @@ Auto-generated from `main`. Browse inline or compare against PR branches.
 | `RowPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:desktop-daemon-bench/RowPreview_Row-c8bd7b16.png" width="150" /> |
 | `StackPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:desktop-daemon-bench/StackPreview_Stack-8cf5ab32.png" width="150" /> |
 
-## samples:remotecompose
-
-| Preview | Image |
-|---------|-------|
-| `MainActivity` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/activity__MainActivity.png" width="150" /> |
-| `Remote theme colours` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/colorcatalog__Remote_theme.png" width="150" /> |
-| `RemoteAnimatedCircularProgressIndicatorEmbeddedPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteAnimatedCircularProgressIndicatorEmbeddedPreview-b1500f26.png" width="150" /> |
-| `RemoteAnimatedCircularProgressIndicatorStandardPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteAnimatedCircularProgressIndicatorStandardPreview-012dea9c.png" width="150" /> |
-| `RemoteButtonEnabledPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteButtonEnabledPreview-23dedf54.png" width="150" /> |
-| `RemoteButtonWithBorderPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteButtonWithBorderPreview-298b3408.png" width="150" /> |
-| `RemoteButtonWithNamedLabelPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteButtonWithNamedLabelPreview-f3014b8f.png" width="150" /> |
-| `RemoteButtonWithShapePreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteButtonWithShapePreview-3935d3f3.png" width="150" /> |
-| `RemoteCube3dFromBelowPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteCube3dFromBelowPreview-1aa9c236.png" width="150" /> |
-| `RemoteCube3dPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteCube3dPreview-73d73c56.png" width="150" /> |
-| `RemoteCube3dSpinningPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteCube3dSpinningPreview-f9f041e1.gif" width="150" /> |
-| `RemoteIndeterminateCircularProgressIndicatorEmbeddedPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteIndeterminateCircularProgressIndicatorEmbeddedPreview-53123345.gif" width="150" /> |
-| `RemoteIndeterminateCircularProgressIndicatorStandardPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteIndeterminateCircularProgressIndicatorStandardPreview-ce0e723c.gif" width="150" /> |
-| `RemoteShaderGradientPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteShaderGradientPreview-6739688f.png" width="150" /> |
-| `RemoteTexturedCubeInteractionPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteTexturedCubeInteractionPreview-73417cf7.png" width="150" /> |
-| `RemoteTexturedCubeInteractionPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteTexturedCubeInteractionPreview-73417cf7.gif" width="150" /> |
-| `RemoteTexturedCubePreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteTexturedCubePreview-3d91fa07.png" width="150" /> |
-| `RemoteWallCardPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteWallCardPreview-3df37787.png" width="150" /> |
-| `RemoteWidgetSquirclePreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/RemoteWidgetSquirclePreview_Remote_Widget_Squircle-2f39ed33.png" width="150" /> |
-| `Remote theme shapes` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/shapecatalog__Remote_theme.png" width="150" /> |
-| `Remote theme type styles` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/typographycatalog__Remote_theme.png" width="150" /> |
-| `Remote Coral theme` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/wearthemecatalog__Remote_Coral.png" width="150" /> |
-| `Remote Default theme` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:remotecompose/wearthemecatalog__Remote_Default.png" width="150" /> |
-
 ## samples:sdk-matrix
 
 | Preview | Image |
@@ -537,21 +509,4 @@ Auto-generated from `main`. Browse inline or compare against PR branches.
 | `BatchGreenPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:sdk-matrix/BatchGreenPreview_BatchGreen-81c9bd5d.png" width="150" /> |
 | `BatchRedPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:sdk-matrix/BatchRedPreview_BatchRed-011c79f4.png" width="150" /> |
 | `SdkMatrixPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:sdk-matrix/SdkMatrixPreview_SdkMatrixPreview-79bf257a.png" width="150" /> |
-
-## samples:wear-widget
-
-| Preview | Image |
-|---------|-------|
-| `ActivitySummaryWidgetRectangularPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ActivitySummaryWidgetRectangularPreview_Rectangular_Preview-860a1011.png" width="150" /> |
-| `ActivitySummaryWidgetRoundPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ActivitySummaryWidgetRoundPreview_Round_Preview-55cf0f7d.png" width="150" /> |
-| `ActivitySummaryWidgetSquirclePreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ActivitySummaryWidgetSquirclePreview_Squircle_Preview-a0071b12.png" width="150" /> |
-| `ImageWidgetDeviceSpecPreview · parameter 0` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ImageWidgetDeviceSpecPreview_Image_Widget_Device_Spec-f47b26ee_PARAM_0.png" width="150" /> |
-| `ImageWidgetDeviceSpecPreview · parameter 1` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ImageWidgetDeviceSpecPreview_Image_Widget_Device_Spec-f47b26ee_PARAM_1.png" width="150" /> |
-| `ImageWidgetFixedPreview` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ImageWidgetFixedPreview_Image_Widget_Fixed-a795d081.png" width="150" /> |
-| `ImageWidgetSquircleLargePreview · parameter 0` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ImageWidgetSquircleLargePreview_Image_Widget_Squircle_Large-3af652d3_PARAM_0.png" width="150" /> |
-| `ImageWidgetSquircleLargePreview · parameter 1` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ImageWidgetSquircleLargePreview_Image_Widget_Squircle_Large-3af652d3_PARAM_1.png" width="150" /> |
-| `ImageWidgetSquirclePreview · parameter 0` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ImageWidgetSquirclePreview_Image_Widget_Squircle-a5e42be2_PARAM_0.png" width="150" /> |
-| `ImageWidgetSquirclePreview · parameter 1` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ImageWidgetSquirclePreview_Image_Widget_Squircle-a5e42be2_PARAM_1.png" width="150" /> |
-| `ImageWidgetSquirclePreview · parameter 2` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ImageWidgetSquirclePreview_Image_Widget_Squircle-a5e42be2_PARAM_2.png" width="150" /> |
-| `ImageWidgetSquirclePreview · parameter 3` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/main/renders/samples:wear-widget/ImageWidgetSquirclePreview_Image_Widget_Squircle-a5e42be2_PARAM_3.png" width="150" /> |
 
