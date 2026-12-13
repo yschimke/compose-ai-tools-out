@@ -100,7 +100,7 @@
     "functionName": "calendar2Preview",
     "module": "app",
     "renderBasename": "calendar2Preview_Large_Round_0_94f-fd4193b2.png",
-    "sha256": "a300b1b7e8054ca0c82377c557da1b2cba72c7f0635e2959d7f12e8c5e1f25c8",
+    "sha256": "861b6578996591dc66ff69a73987538c0ea3daba439262b99a32fd64f61168e6",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Calendar.kt"
   },
   "app/com.example.wear.tiles.golden.CalendarKt.calendar2Preview_Large Round 1.00f": {
@@ -108,7 +108,7 @@
     "functionName": "calendar2Preview",
     "module": "app",
     "renderBasename": "calendar2Preview_Large_Round_1_00f-9aa6676d.png",
-    "sha256": "4af4a427bb88ed5be83c55a25be45361960adcbba86a48de22561bed2114cf2b",
+    "sha256": "883d568e8e1bca7ea305c98561c34d6df52e91b7245dbbfc76afd7f227d68ba3",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Calendar.kt"
   },
   "app/com.example.wear.tiles.golden.CalendarKt.calendar2Preview_Large Round 1.24f": {
@@ -116,7 +116,7 @@
     "functionName": "calendar2Preview",
     "module": "app",
     "renderBasename": "calendar2Preview_Large_Round_1_24f-4ab2553f.png",
-    "sha256": "3cc7731785b822cf575d1270ad123ad1cb7b12506f0da5877ec71a383c7597ab",
+    "sha256": "061d4d00aebbcd005e290e174fc59f626777b12f1d6312301fe6bf9873405614",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Calendar.kt"
   },
   "app/com.example.wear.tiles.golden.CalendarKt.calendar2Preview_Small Round 0.94f": {
@@ -124,7 +124,7 @@
     "functionName": "calendar2Preview",
     "module": "app",
     "renderBasename": "calendar2Preview_Small_Round_0_94f-a09b1d70.png",
-    "sha256": "91f736d8c30800483a38cac7034455c8213363479976149583b382ca8913db5c",
+    "sha256": "114106f33b216580115665cc24aa5dd02899fb6a5ea4107e702ef08dc0cb49ae",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Calendar.kt"
   },
   "app/com.example.wear.tiles.golden.CalendarKt.calendar2Preview_Small Round 1.00f": {
@@ -132,7 +132,7 @@
     "functionName": "calendar2Preview",
     "module": "app",
     "renderBasename": "calendar2Preview_Small_Round_1_00f-c25fae7d.png",
-    "sha256": "7d7507e0efd58ca589f88d4a53ad70e0e8faf48440f56137c174f7149f67ad96",
+    "sha256": "20ea11a0328e8c4981d93dfa17a2f44f56ecff6f45656ec2cef42db12a877703",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Calendar.kt"
   },
   "app/com.example.wear.tiles.golden.CalendarKt.calendar2Preview_Small Round 1.24f": {
@@ -140,7 +140,7 @@
     "functionName": "calendar2Preview",
     "module": "app",
     "renderBasename": "calendar2Preview_Small_Round_1_24f-60472ead.png",
-    "sha256": "eaf3ac876dbf0cb4b848902788331523ffc1798d0ae763166302f237434483dd",
+    "sha256": "909aedb781f1ef724dd89e19b5bb7da31835eb5190f55343a8d68eeacbbb7895",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Calendar.kt"
   },
   "app/com.example.wear.tiles.golden.GoalKt.goalPreview_Large Round 0.94f": {
@@ -228,7 +228,7 @@
     "functionName": "calendar2",
     "module": "app",
     "renderBasename": "calendar2_Large_Round-7b71dd6f.png",
-    "sha256": "4af4a427bb88ed5be83c55a25be45361960adcbba86a48de22561bed2114cf2b",
+    "sha256": "883d568e8e1bca7ea305c98561c34d6df52e91b7245dbbfc76afd7f227d68ba3",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.calendar2_Small Round": {
@@ -236,7 +236,7 @@
     "functionName": "calendar2",
     "module": "app",
     "renderBasename": "calendar2_Small_Round-4d689c79.png",
-    "sha256": "7d7507e0efd58ca589f88d4a53ad70e0e8faf48440f56137c174f7149f67ad96",
+    "sha256": "20ea11a0328e8c4981d93dfa17a2f44f56ecff6f45656ec2cef42db12a877703",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.contacts2_Large Round": {
@@ -244,7 +244,7 @@
     "functionName": "contacts2",
     "module": "app",
     "renderBasename": "contacts2_Large_Round-3be4f2a2.png",
-    "sha256": "4e8af5eb64ea95e00a068e11f57936931665a00e0e4c441baef13eb5bf4f4ff2",
+    "sha256": "b17d9b1cce328455e3772dfab8f67b96a4bf3438e08c37ae6f418ffbad1a3e0d",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.contacts2_Small Round": {
@@ -252,7 +252,7 @@
     "functionName": "contacts2",
     "module": "app",
     "renderBasename": "contacts2_Small_Round-a7d0b92b.png",
-    "sha256": "babe7ed7c1e90b56e08adc1adec0626b6da9cdaf33a7d6db6b77093cd2f1a3fa",
+    "sha256": "1513a787ffd839966adaa367b239aa7b477102bed1212635325e9af030f8cc9f",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.contacts5_Large Round": {
@@ -260,7 +260,7 @@
     "functionName": "contacts5",
     "module": "app",
     "renderBasename": "contacts5_Large_Round-13725b76.png",
-    "sha256": "0651b688ee91efb13deb017dccb61e01cd380cf6633f9059ba4197858a57211b",
+    "sha256": "48d6aa9e3d3c34e9be900c5aaeaacc9b3e1fc3e5db1461cd9b2332423ac16342",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.contacts5_Small Round": {
@@ -268,7 +268,7 @@
     "functionName": "contacts5",
     "module": "app",
     "renderBasename": "contacts5_Small_Round-e16a8fdb.png",
-    "sha256": "ebc8815d6fb5b7e5dd2cade0fc8b94f3c83e81afa7baa1178676d37162b5e194",
+    "sha256": "97a3afd2b796c2612d1d0fffd54f997b42155227a7fda5b7adddb99c2e071521",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.contacts6_Large Round": {
@@ -276,7 +276,7 @@
     "functionName": "contacts6",
     "module": "app",
     "renderBasename": "contacts6_Large_Round-78136a93.png",
-    "sha256": "9cdc5e0459be8e8bfd6916a265be4929b29fab9b3f5e93655e38fde23632f5c1",
+    "sha256": "f02b7e5f2a71355d6c132855e6e985a1ccbcb32378be3f58dce255f991a81977",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.contacts6_Small Round": {
@@ -284,7 +284,7 @@
     "functionName": "contacts6",
     "module": "app",
     "renderBasename": "contacts6_Small_Round-d561b824.png",
-    "sha256": "ebc8815d6fb5b7e5dd2cade0fc8b94f3c83e81afa7baa1178676d37162b5e194",
+    "sha256": "97a3afd2b796c2612d1d0fffd54f997b42155227a7fda5b7adddb99c2e071521",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.goal_Large Round": {
@@ -308,7 +308,7 @@
     "functionName": "hike",
     "module": "app",
     "renderBasename": "hike_Large_Round-eb2d8996.png",
-    "sha256": "30ac1f8de27b38792ab355b52326b23b80dc9ef1b5d55b6047abbda6445b458a",
+    "sha256": "c64d8959504bad79f8669f95c9b1b30947c88b919b129beb19cc37e257cf5e0e",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.hike_Small Round": {
@@ -316,7 +316,7 @@
     "functionName": "hike",
     "module": "app",
     "renderBasename": "hike_Small_Round-beed5b92.png",
-    "sha256": "991d10c8ae5e84cdd50db6bf0e549a27603ad5b7fe973e26c0e053890c18f719",
+    "sha256": "60eb15a7ce43ae6f5c9b5c1ace2d52a1768f11be7e9b5724d1860a1db5b2e810",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.media_Large Round": {
@@ -324,7 +324,7 @@
     "functionName": "media",
     "module": "app",
     "renderBasename": "media_Large_Round-f71f0027.png",
-    "sha256": "e22aedc24bd37ea927ed09cd4bf3e2e2cc18567ed1104f2d6f1b50e74fdf86f2",
+    "sha256": "32a16454e7a69acc77108b4eecbdd101dbd75ac0312fb765b9fa4d62e90d1e7c",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.media_Small Round": {
@@ -332,7 +332,7 @@
     "functionName": "media",
     "module": "app",
     "renderBasename": "media_Small_Round-2e83941d.png",
-    "sha256": "fcbfcd8ac872babe0843d35ab441df84031668ebefa4d668f66149c7eaffc41d",
+    "sha256": "c3bea200f8cba6581f2c81a983a55e331c9453f394607c713004acc09b9af60d",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.mindfulness_Large Round": {
@@ -356,7 +356,7 @@
     "functionName": "news",
     "module": "app",
     "renderBasename": "news_Large_Round-0ad811c9.png",
-    "sha256": "595802b687443fc47e26ee95a923db43eca3d930d3d8afcb4ec21205cb0ee926",
+    "sha256": "ac3abb24238e8114547cc5e031d496134592c3068dcf9e74409aac9159b65c6c",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.news_Small Round": {
@@ -364,7 +364,7 @@
     "functionName": "news",
     "module": "app",
     "renderBasename": "news_Small_Round-fa561661.png",
-    "sha256": "4c94e7b6c6ff5f688b9e75d72e3455056a22e68e736c4a781f672c7fc956cda8",
+    "sha256": "f8ba2e5e497df5abf56bf0b51e6157718106fefba2fd7614370f85899ccce2a9",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/GoldenTiles.kt"
   },
   "app/com.example.wear.tiles.golden.GoldenTilesKt.run_Large Round": {
@@ -452,7 +452,7 @@
     "functionName": "hikePreview",
     "module": "app",
     "renderBasename": "hikePreview_Large_Round_0_94f-c6432c77.png",
-    "sha256": "1056b81722c0506a9dcafdc69811d227d9b8c66413df61800b2fc1517500a383",
+    "sha256": "c6e78aee66de364b4b9624e060192658fb6f6151770d9929cdef514cb3ed1470",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Hike.kt"
   },
   "app/com.example.wear.tiles.golden.HikeKt.hikePreview_Large Round 1.00f": {
@@ -460,7 +460,7 @@
     "functionName": "hikePreview",
     "module": "app",
     "renderBasename": "hikePreview_Large_Round_1_00f-d8e80823.png",
-    "sha256": "30ac1f8de27b38792ab355b52326b23b80dc9ef1b5d55b6047abbda6445b458a",
+    "sha256": "c64d8959504bad79f8669f95c9b1b30947c88b919b129beb19cc37e257cf5e0e",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Hike.kt"
   },
   "app/com.example.wear.tiles.golden.HikeKt.hikePreview_Large Round 1.24f": {
@@ -468,7 +468,7 @@
     "functionName": "hikePreview",
     "module": "app",
     "renderBasename": "hikePreview_Large_Round_1_24f-95d47c7c.png",
-    "sha256": "f4c27370f1961450962da63d085b17f900749ec8fc4a8422c61b5f879ae969ff",
+    "sha256": "dd7766f0a098b01bc779eca5e71a1bd663a97ec268a9e093f90f6894027b4dfe",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Hike.kt"
   },
   "app/com.example.wear.tiles.golden.HikeKt.hikePreview_Small Round 0.94f": {
@@ -476,7 +476,7 @@
     "functionName": "hikePreview",
     "module": "app",
     "renderBasename": "hikePreview_Small_Round_0_94f-cdd715a8.png",
-    "sha256": "bd23a8289b19943a4e831ad62d3054f790556d5177b40f13d3b3995e2143c9fb",
+    "sha256": "c9f1544ff1e5f6084b4a83fb644203c24ed05ec08bed3a4040afc6a3588165c0",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Hike.kt"
   },
   "app/com.example.wear.tiles.golden.HikeKt.hikePreview_Small Round 1.00f": {
@@ -484,7 +484,7 @@
     "functionName": "hikePreview",
     "module": "app",
     "renderBasename": "hikePreview_Small_Round_1_00f-89af9e33.png",
-    "sha256": "991d10c8ae5e84cdd50db6bf0e549a27603ad5b7fe973e26c0e053890c18f719",
+    "sha256": "60eb15a7ce43ae6f5c9b5c1ace2d52a1768f11be7e9b5724d1860a1db5b2e810",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Hike.kt"
   },
   "app/com.example.wear.tiles.golden.HikeKt.hikePreview_Small Round 1.24f": {
@@ -492,7 +492,7 @@
     "functionName": "hikePreview",
     "module": "app",
     "renderBasename": "hikePreview_Small_Round_1_24f-8d7350cd.png",
-    "sha256": "f290bee6710f86f6657183bc1dcedb09d19f2ed231604c4f9e466f30bacabe5d",
+    "sha256": "f366ab85f64e2ad100f9a9950634f130b36d5bc06265f413de174e681e1382ca",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Hike.kt"
   },
   "app/com.example.wear.tiles.golden.MediaKt.mediaPreview_Large Round 0.94f": {
@@ -500,7 +500,7 @@
     "functionName": "mediaPreview",
     "module": "app",
     "renderBasename": "mediaPreview_Large_Round_0_94f-4792ebc1.png",
-    "sha256": "3c687d1e4ed43dde4ab741673a97736ace2016ecb436efb70db8db4782494558",
+    "sha256": "8854890ed4305328c91b3ad4573ac4401e7cdebbaafd5eea9aac11afe161c233",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Media.kt"
   },
   "app/com.example.wear.tiles.golden.MediaKt.mediaPreview_Large Round 1.00f": {
@@ -508,7 +508,7 @@
     "functionName": "mediaPreview",
     "module": "app",
     "renderBasename": "mediaPreview_Large_Round_1_00f-21598ab1.png",
-    "sha256": "e22aedc24bd37ea927ed09cd4bf3e2e2cc18567ed1104f2d6f1b50e74fdf86f2",
+    "sha256": "32a16454e7a69acc77108b4eecbdd101dbd75ac0312fb765b9fa4d62e90d1e7c",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Media.kt"
   },
   "app/com.example.wear.tiles.golden.MediaKt.mediaPreview_Large Round 1.24f": {
@@ -516,7 +516,7 @@
     "functionName": "mediaPreview",
     "module": "app",
     "renderBasename": "mediaPreview_Large_Round_1_24f-972a7fcc.png",
-    "sha256": "4fd395b65f43066098025d24989ae62623d231c0c4c769d90bfd9282b7f18b53",
+    "sha256": "ac20b5d4b2482620294d38cf1db3fb33471b13c048560d09b4e422eafb950f8c",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Media.kt"
   },
   "app/com.example.wear.tiles.golden.MediaKt.mediaPreview_Small Round 0.94f": {
@@ -524,7 +524,7 @@
     "functionName": "mediaPreview",
     "module": "app",
     "renderBasename": "mediaPreview_Small_Round_0_94f-b959626f.png",
-    "sha256": "e890740dcda2406f2a96798bd1ed03ce2d371300424a156109a4b4fd946752f1",
+    "sha256": "0f3aedc4616a580fcdb33b0d76c58795e92324890721882f69226023aa95aaa0",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Media.kt"
   },
   "app/com.example.wear.tiles.golden.MediaKt.mediaPreview_Small Round 1.00f": {
@@ -532,7 +532,7 @@
     "functionName": "mediaPreview",
     "module": "app",
     "renderBasename": "mediaPreview_Small_Round_1_00f-04747467.png",
-    "sha256": "fcbfcd8ac872babe0843d35ab441df84031668ebefa4d668f66149c7eaffc41d",
+    "sha256": "c3bea200f8cba6581f2c81a983a55e331c9453f394607c713004acc09b9af60d",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Media.kt"
   },
   "app/com.example.wear.tiles.golden.MediaKt.mediaPreview_Small Round 1.24f": {
@@ -540,7 +540,7 @@
     "functionName": "mediaPreview",
     "module": "app",
     "renderBasename": "mediaPreview_Small_Round_1_24f-be2a772d.png",
-    "sha256": "2cb5b43b83ab8cd6f3574622cf485d2431d6d4db1c3fbe5c86965cd8f894b7d5",
+    "sha256": "3087abd536ea587117c50af5603b7e74673f2977e5638326cb22904afa747c91",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Media.kt"
   },
   "app/com.example.wear.tiles.golden.MeditationKt.mindfulnessPreview_Large Round 0.94f": {
@@ -596,7 +596,7 @@
     "functionName": "newsPreview",
     "module": "app",
     "renderBasename": "newsPreview_Large_Round_0_94f-27276569.png",
-    "sha256": "0db3cae8931a0682ab554b6bdf95480e4d69a83d460cb7b994d71b9b4c9373f9",
+    "sha256": "1aad3532a58701551e0d9fecbddd5ad6a3159c783c1f1ffb397dc335171909eb",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/News.kt"
   },
   "app/com.example.wear.tiles.golden.NewsKt.newsPreview_Large Round 1.00f": {
@@ -604,7 +604,7 @@
     "functionName": "newsPreview",
     "module": "app",
     "renderBasename": "newsPreview_Large_Round_1_00f-5db70f2d.png",
-    "sha256": "595802b687443fc47e26ee95a923db43eca3d930d3d8afcb4ec21205cb0ee926",
+    "sha256": "ac3abb24238e8114547cc5e031d496134592c3068dcf9e74409aac9159b65c6c",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/News.kt"
   },
   "app/com.example.wear.tiles.golden.NewsKt.newsPreview_Large Round 1.24f": {
@@ -612,7 +612,7 @@
     "functionName": "newsPreview",
     "module": "app",
     "renderBasename": "newsPreview_Large_Round_1_24f-ff99a545.png",
-    "sha256": "5c92c5ba804f6370124a991e6fbf7689d02a2c606567a8749218e9c480eb71a2",
+    "sha256": "86a23dd7354e39536d2f1297b512c324b9e03a80e9582c54d783034d7d7aee28",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/News.kt"
   },
   "app/com.example.wear.tiles.golden.NewsKt.newsPreview_Small Round 0.94f": {
@@ -620,7 +620,7 @@
     "functionName": "newsPreview",
     "module": "app",
     "renderBasename": "newsPreview_Small_Round_0_94f-0c853673.png",
-    "sha256": "ea0debc8cfaf19dbcbaa02066df5774c80cf073e8208b8be7a78724a767777f2",
+    "sha256": "2ba4e6c94845fcd72cd8a02ebc2e6fa6fa4a11a679c94329bbd5ee7385614937",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/News.kt"
   },
   "app/com.example.wear.tiles.golden.NewsKt.newsPreview_Small Round 1.00f": {
@@ -628,7 +628,7 @@
     "functionName": "newsPreview",
     "module": "app",
     "renderBasename": "newsPreview_Small_Round_1_00f-e7baf2fa.png",
-    "sha256": "4c94e7b6c6ff5f688b9e75d72e3455056a22e68e736c4a781f672c7fc956cda8",
+    "sha256": "f8ba2e5e497df5abf56bf0b51e6157718106fefba2fd7614370f85899ccce2a9",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/News.kt"
   },
   "app/com.example.wear.tiles.golden.NewsKt.newsPreview_Small Round 1.24f": {
@@ -636,7 +636,7 @@
     "functionName": "newsPreview",
     "module": "app",
     "renderBasename": "newsPreview_Small_Round_1_24f-cc0cf1b0.png",
-    "sha256": "a9f0bef70f54d3e6ce9a6e744864ea9cafe6e5184c89eb6b3816cfb581113498",
+    "sha256": "7fc70583903bdf096d5c742b611bfb50867d65b4dac26a3ac216b8969c0ce58b",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/News.kt"
   },
   "app/com.example.wear.tiles.golden.SkiKt.skiPreview_Large Round 0.94f": {
@@ -692,7 +692,7 @@
     "functionName": "socialPreview1",
     "module": "app",
     "renderBasename": "socialPreview1_Large_Round_0_94f-d2fda872.png",
-    "sha256": "875130e259fa9cc9fcef3afb6e4da07bd410b86aff16513973ad654a5dc5a180",
+    "sha256": "0503dd4149985fae0e2df8261bd6a33d1c921fa6ec31bf312adf965e3ce90440",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview1_Large Round 1.00f": {
@@ -700,7 +700,7 @@
     "functionName": "socialPreview1",
     "module": "app",
     "renderBasename": "socialPreview1_Large_Round_1_00f-20ada1d3.png",
-    "sha256": "7383c1aebccedf879f473cc52f34484f31b6d46c2f230db699eec3bfef7250cd",
+    "sha256": "6ff71aad8064bbd7bddbc494b3e470f66f7fe8dedc9e12e91064d1b839e6102f",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview1_Large Round 1.24f": {
@@ -708,7 +708,7 @@
     "functionName": "socialPreview1",
     "module": "app",
     "renderBasename": "socialPreview1_Large_Round_1_24f-4e293fa3.png",
-    "sha256": "3678eb1c57b7b720737de656eace9bea72b7b809ab682a60203ce7914579f50d",
+    "sha256": "9140f8fda38adae35b7a30ed5d35bb6356c60989452b95af59bde81a251c0d40",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview1_Small Round 0.94f": {
@@ -716,7 +716,7 @@
     "functionName": "socialPreview1",
     "module": "app",
     "renderBasename": "socialPreview1_Small_Round_0_94f-dcb80719.png",
-    "sha256": "ac9f4ee4731be4aa9e6c490326c53b366cd7e8d308c093f740a86fdddc50ce78",
+    "sha256": "2e4b82f91bd6bd9750da42ae9f2efa0343fe909e2894901c0a8d7dcbb1ff609b",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview1_Small Round 1.00f": {
@@ -724,7 +724,7 @@
     "functionName": "socialPreview1",
     "module": "app",
     "renderBasename": "socialPreview1_Small_Round_1_00f-2c5bd278.png",
-    "sha256": "35482d805051bb67d439581222f4862251e061be502e17f0aad36eff4c0b6445",
+    "sha256": "00076da7e1777a446a2f8849ea4210f8b9cdd3c5f43313a4aa141406ccaec73e",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview1_Small Round 1.24f": {
@@ -732,7 +732,7 @@
     "functionName": "socialPreview1",
     "module": "app",
     "renderBasename": "socialPreview1_Small_Round_1_24f-3fa98d11.png",
-    "sha256": "7ef99ec20278fcbdbb3aecf4f021823e83fe84063cc16817a79092657833bf7a",
+    "sha256": "c21a4b4c6f6f6f55f72c6bf85a6c9fb65454187515e5a233988fc24a9888c5fd",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview2_Large Round 0.94f": {
@@ -740,7 +740,7 @@
     "functionName": "socialPreview2",
     "module": "app",
     "renderBasename": "socialPreview2_Large_Round_0_94f-79ede690.png",
-    "sha256": "d1d02d7e662b8a487fbc67518c37046fb1dc8e9cf10c7f43559a6ca0c088d8f8",
+    "sha256": "a373a6f3fae22af41f3676a2c5ec788ed6072a6dd8d89f638ee3b54f763bf881",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview2_Large Round 1.00f": {
@@ -748,7 +748,7 @@
     "functionName": "socialPreview2",
     "module": "app",
     "renderBasename": "socialPreview2_Large_Round_1_00f-420072e8.png",
-    "sha256": "4e8af5eb64ea95e00a068e11f57936931665a00e0e4c441baef13eb5bf4f4ff2",
+    "sha256": "b17d9b1cce328455e3772dfab8f67b96a4bf3438e08c37ae6f418ffbad1a3e0d",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview2_Large Round 1.24f": {
@@ -756,7 +756,7 @@
     "functionName": "socialPreview2",
     "module": "app",
     "renderBasename": "socialPreview2_Large_Round_1_24f-1e74f606.png",
-    "sha256": "3b7eea0f4fbfd0c1385fb221bbca945a39c72970635a400054de25ff67315a55",
+    "sha256": "651f568f73c1297286b28451120a78f932e37b4cfbaf69b7e91187a3be506f7e",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview2_Small Round 0.94f": {
@@ -764,7 +764,7 @@
     "functionName": "socialPreview2",
     "module": "app",
     "renderBasename": "socialPreview2_Small_Round_0_94f-9cb8fdf9.png",
-    "sha256": "012a374deadca0fc2df1fdbdc1b2dd7fd252d0ad4ab365a00d1c7166f89e0e3c",
+    "sha256": "5c047026922148fbf38d98a46c75ef650c4ce91520a0e957d3b39d177439b070",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview2_Small Round 1.00f": {
@@ -772,7 +772,7 @@
     "functionName": "socialPreview2",
     "module": "app",
     "renderBasename": "socialPreview2_Small_Round_1_00f-faeb6dfd.png",
-    "sha256": "babe7ed7c1e90b56e08adc1adec0626b6da9cdaf33a7d6db6b77093cd2f1a3fa",
+    "sha256": "1513a787ffd839966adaa367b239aa7b477102bed1212635325e9af030f8cc9f",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview2_Small Round 1.24f": {
@@ -780,7 +780,7 @@
     "functionName": "socialPreview2",
     "module": "app",
     "renderBasename": "socialPreview2_Small_Round_1_24f-04b9c075.png",
-    "sha256": "e74dac5267f6a1b62a8fe3479c8418bdfa4539ed74c2c475aa11c33dd4818024",
+    "sha256": "f3a56063e38c5fe915cf42b8efaadf53b8c9669bda77c97ac601bdffed906a34",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview3_Large Round 0.94f": {
@@ -788,7 +788,7 @@
     "functionName": "socialPreview3",
     "module": "app",
     "renderBasename": "socialPreview3_Large_Round_0_94f-de563135.png",
-    "sha256": "0c15e2ec3d9fa13d93d3b9e1f15aba0898a9d2dc2f4a47ee7591666962dd2de5",
+    "sha256": "a083aad7ea88fa9b4bb47c28de4bbc35985066a63eeada0cd4a5d0749532202d",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview3_Large Round 1.00f": {
@@ -796,7 +796,7 @@
     "functionName": "socialPreview3",
     "module": "app",
     "renderBasename": "socialPreview3_Large_Round_1_00f-438757d0.png",
-    "sha256": "c5dce7bb76439dbc305974fd3df387ba8731615aef297d930638732efd5fc176",
+    "sha256": "2c7162fb29417d4dffb6bda46d15737928bc15200ab70ce5a6224eb189669cb6",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview3_Large Round 1.24f": {
@@ -804,7 +804,7 @@
     "functionName": "socialPreview3",
     "module": "app",
     "renderBasename": "socialPreview3_Large_Round_1_24f-ce7c4dce.png",
-    "sha256": "c5dce7bb76439dbc305974fd3df387ba8731615aef297d930638732efd5fc176",
+    "sha256": "2c7162fb29417d4dffb6bda46d15737928bc15200ab70ce5a6224eb189669cb6",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview3_Small Round 0.94f": {
@@ -812,7 +812,7 @@
     "functionName": "socialPreview3",
     "module": "app",
     "renderBasename": "socialPreview3_Small_Round_0_94f-67c5da10.png",
-    "sha256": "99e15608dd4420a01bf2c35c418f1b195330500d3ddf9708aed32eb9fb754266",
+    "sha256": "94cc09ad819066bf86480d94da8c30aae4d2f7804d97e7328045b4d17ec9dc00",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview3_Small Round 1.00f": {
@@ -820,7 +820,7 @@
     "functionName": "socialPreview3",
     "module": "app",
     "renderBasename": "socialPreview3_Small_Round_1_00f-2ee3a926.png",
-    "sha256": "f45cda811599b428a094a8b0a19d0c5d580d9c7141fab86386c752bbb2efe624",
+    "sha256": "f81a3c3f3b3b58818857ab4a3f600a947ee4be3aa6be0c792e0cf95945c50bc3",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview3_Small Round 1.24f": {
@@ -828,7 +828,7 @@
     "functionName": "socialPreview3",
     "module": "app",
     "renderBasename": "socialPreview3_Small_Round_1_24f-e4582519.png",
-    "sha256": "f45cda811599b428a094a8b0a19d0c5d580d9c7141fab86386c752bbb2efe624",
+    "sha256": "f81a3c3f3b3b58818857ab4a3f600a947ee4be3aa6be0c792e0cf95945c50bc3",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview4_Large Round 0.94f": {
@@ -836,7 +836,7 @@
     "functionName": "socialPreview4",
     "module": "app",
     "renderBasename": "socialPreview4_Large_Round_0_94f-99d23f14.png",
-    "sha256": "483e1512c4f7405689bff7fea8d1bd3d040d5dafe7d0befd15cae332cef747bc",
+    "sha256": "e3cf039bb2e231fad958674528763c5ca3dd7cf9e0ad68ebe16d0e208fc11c7b",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview4_Large Round 1.00f": {
@@ -844,7 +844,7 @@
     "functionName": "socialPreview4",
     "module": "app",
     "renderBasename": "socialPreview4_Large_Round_1_00f-cc036b54.png",
-    "sha256": "700f37c280ac0b447909094e7f230786fbb4cd15eb6bdf646aa9bc8df7dcccd9",
+    "sha256": "6dd803eeeb24c877d7736638e87e1febb9f8c9bd519120cfc0bc57c0f47c90ce",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview4_Large Round 1.24f": {
@@ -852,7 +852,7 @@
     "functionName": "socialPreview4",
     "module": "app",
     "renderBasename": "socialPreview4_Large_Round_1_24f-7e189728.png",
-    "sha256": "700f37c280ac0b447909094e7f230786fbb4cd15eb6bdf646aa9bc8df7dcccd9",
+    "sha256": "6dd803eeeb24c877d7736638e87e1febb9f8c9bd519120cfc0bc57c0f47c90ce",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview4_Small Round 0.94f": {
@@ -860,7 +860,7 @@
     "functionName": "socialPreview4",
     "module": "app",
     "renderBasename": "socialPreview4_Small_Round_0_94f-da88014c.png",
-    "sha256": "51a7eb3474830ead72bb54889eb4aa8f6071707faadc93a6b2045bf28d532398",
+    "sha256": "356312e5c672eafdd73e442c0f6d61ce7f72e1fb1b8da9931d6acba8e3514089",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview4_Small Round 1.00f": {
@@ -868,7 +868,7 @@
     "functionName": "socialPreview4",
     "module": "app",
     "renderBasename": "socialPreview4_Small_Round_1_00f-606e939e.png",
-    "sha256": "ebc8815d6fb5b7e5dd2cade0fc8b94f3c83e81afa7baa1178676d37162b5e194",
+    "sha256": "97a3afd2b796c2612d1d0fffd54f997b42155227a7fda5b7adddb99c2e071521",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview4_Small Round 1.24f": {
@@ -876,7 +876,7 @@
     "functionName": "socialPreview4",
     "module": "app",
     "renderBasename": "socialPreview4_Small_Round_1_24f-a6033314.png",
-    "sha256": "ebc8815d6fb5b7e5dd2cade0fc8b94f3c83e81afa7baa1178676d37162b5e194",
+    "sha256": "97a3afd2b796c2612d1d0fffd54f997b42155227a7fda5b7adddb99c2e071521",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview5_Large Round 0.94f": {
@@ -884,7 +884,7 @@
     "functionName": "socialPreview5",
     "module": "app",
     "renderBasename": "socialPreview5_Large_Round_0_94f-ecef9a29.png",
-    "sha256": "af30a7e4dfc12e316a8f932d075725674dec3bc2f0c17fae3126f957fe913157",
+    "sha256": "db062d5d8e2c4bb06f6a6f1651b03253f71479d3c892b1ed7459487d042446d8",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview5_Large Round 1.00f": {
@@ -892,7 +892,7 @@
     "functionName": "socialPreview5",
     "module": "app",
     "renderBasename": "socialPreview5_Large_Round_1_00f-cba4b077.png",
-    "sha256": "0651b688ee91efb13deb017dccb61e01cd380cf6633f9059ba4197858a57211b",
+    "sha256": "48d6aa9e3d3c34e9be900c5aaeaacc9b3e1fc3e5db1461cd9b2332423ac16342",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview5_Large Round 1.24f": {
@@ -900,7 +900,7 @@
     "functionName": "socialPreview5",
     "module": "app",
     "renderBasename": "socialPreview5_Large_Round_1_24f-256fdb29.png",
-    "sha256": "0651b688ee91efb13deb017dccb61e01cd380cf6633f9059ba4197858a57211b",
+    "sha256": "48d6aa9e3d3c34e9be900c5aaeaacc9b3e1fc3e5db1461cd9b2332423ac16342",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview5_Small Round 0.94f": {
@@ -908,7 +908,7 @@
     "functionName": "socialPreview5",
     "module": "app",
     "renderBasename": "socialPreview5_Small_Round_0_94f-eabafbbd.png",
-    "sha256": "51a7eb3474830ead72bb54889eb4aa8f6071707faadc93a6b2045bf28d532398",
+    "sha256": "356312e5c672eafdd73e442c0f6d61ce7f72e1fb1b8da9931d6acba8e3514089",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview5_Small Round 1.00f": {
@@ -916,7 +916,7 @@
     "functionName": "socialPreview5",
     "module": "app",
     "renderBasename": "socialPreview5_Small_Round_1_00f-4feebb4a.png",
-    "sha256": "ebc8815d6fb5b7e5dd2cade0fc8b94f3c83e81afa7baa1178676d37162b5e194",
+    "sha256": "97a3afd2b796c2612d1d0fffd54f997b42155227a7fda5b7adddb99c2e071521",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview5_Small Round 1.24f": {
@@ -924,7 +924,7 @@
     "functionName": "socialPreview5",
     "module": "app",
     "renderBasename": "socialPreview5_Small_Round_1_24f-a52e59e1.png",
-    "sha256": "ebc8815d6fb5b7e5dd2cade0fc8b94f3c83e81afa7baa1178676d37162b5e194",
+    "sha256": "97a3afd2b796c2612d1d0fffd54f997b42155227a7fda5b7adddb99c2e071521",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview6_Large Round 0.94f": {
@@ -932,7 +932,7 @@
     "functionName": "socialPreview6",
     "module": "app",
     "renderBasename": "socialPreview6_Large_Round_0_94f-f4420939.png",
-    "sha256": "abb7b46bea2c660825dda28fe0859d3ed056faa0222cd0d5d918c7f5c6ca28d5",
+    "sha256": "7b2d1d047e1abaf29d94f05c33c2252e95325ccc15825cb5a3f594eb24e61408",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview6_Large Round 1.00f": {
@@ -940,7 +940,7 @@
     "functionName": "socialPreview6",
     "module": "app",
     "renderBasename": "socialPreview6_Large_Round_1_00f-cb4d80e2.png",
-    "sha256": "9cdc5e0459be8e8bfd6916a265be4929b29fab9b3f5e93655e38fde23632f5c1",
+    "sha256": "f02b7e5f2a71355d6c132855e6e985a1ccbcb32378be3f58dce255f991a81977",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview6_Large Round 1.24f": {
@@ -948,7 +948,7 @@
     "functionName": "socialPreview6",
     "module": "app",
     "renderBasename": "socialPreview6_Large_Round_1_24f-ec0acb62.png",
-    "sha256": "9cdc5e0459be8e8bfd6916a265be4929b29fab9b3f5e93655e38fde23632f5c1",
+    "sha256": "f02b7e5f2a71355d6c132855e6e985a1ccbcb32378be3f58dce255f991a81977",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview6_Small Round 0.94f": {
@@ -956,7 +956,7 @@
     "functionName": "socialPreview6",
     "module": "app",
     "renderBasename": "socialPreview6_Small_Round_0_94f-7323e67b.png",
-    "sha256": "51a7eb3474830ead72bb54889eb4aa8f6071707faadc93a6b2045bf28d532398",
+    "sha256": "356312e5c672eafdd73e442c0f6d61ce7f72e1fb1b8da9931d6acba8e3514089",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview6_Small Round 1.00f": {
@@ -964,7 +964,7 @@
     "functionName": "socialPreview6",
     "module": "app",
     "renderBasename": "socialPreview6_Small_Round_1_00f-1a8baf0b.png",
-    "sha256": "ebc8815d6fb5b7e5dd2cade0fc8b94f3c83e81afa7baa1178676d37162b5e194",
+    "sha256": "97a3afd2b796c2612d1d0fffd54f997b42155227a7fda5b7adddb99c2e071521",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.SocialKt.socialPreview6_Small Round 1.24f": {
@@ -972,7 +972,7 @@
     "functionName": "socialPreview6",
     "module": "app",
     "renderBasename": "socialPreview6_Small_Round_1_24f-5093a4cc.png",
-    "sha256": "ebc8815d6fb5b7e5dd2cade0fc8b94f3c83e81afa7baa1178676d37162b5e194",
+    "sha256": "97a3afd2b796c2612d1d0fffd54f997b42155227a7fda5b7adddb99c2e071521",
     "sourceFile": "src/debug/java/com/example/wear/tiles/golden/Social.kt"
   },
   "app/com.example.wear.tiles.golden.TimerKt.timer1LayoutPreview_Large Round 0.94f": {
