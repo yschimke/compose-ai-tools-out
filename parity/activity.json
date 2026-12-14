@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-14T10:20:15.212Z",
+  "generatedAt": "2026-12-14T18:54:19.459Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "5ac13d17cfc44434b1a886cd68aba05cd1bbda4f",
+        "subject": "chore(main): release 2.112.0 (#6890)",
+        "at": "2026-12-14T18:28:17Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "7b533440131b21e69746ec84f939801b6efba9f1",
+        "subject": "feat(ui-builder): publish a catalog's Remote JSON recipes in statusSemantics (#6889)",
+        "at": "2026-12-14T18:27:25Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "3eb2bc770834064d80158bbe0e7915db735fdff1",
         "subject": "build(samples): compile xr-glimmer against android-37.2 (#6887)",
@@ -467,22 +483,6 @@
         "subject": "chore(ci): update the design-artifacts export driver to v2.107.3 (#6818)",
         "at": "2026-12-01T22:19:04Z",
         "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "4dbb2c9733abcfc64fd34b888f4a97816f4ea024",
-        "subject": "chore(deps): update dependency yschimke/compose-preview-xr to v2.0.7 (#6816)",
-        "at": "2026-12-01T22:18:00Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "15afeb91ae605ecedab62befef26d58779e985ca",
-        "subject": "fix(bundle): record built jar sha256 on unhashed Bazel Maven coordinates (#6814)",
-        "at": "2026-12-01T22:13:38Z",
-        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       }
