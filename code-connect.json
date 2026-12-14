@@ -7,7 +7,7 @@
     "ref": "main",
     "module": ":samples:design-catalog-m3"
   },
-  "generatedAt": "2026-12-14T06:26:39.034Z",
+  "generatedAt": "2026-12-14T08:29:12.281Z",
   "mappings": [
     {
       "componentId": "Button/Filled",
