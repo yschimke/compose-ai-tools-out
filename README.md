@@ -24,13 +24,23 @@ Auto-rendered by the integration matrix from [`android/adaptive-apps-samples@mai
 - Source: [`android/adaptive-apps-samples@main`](https://github.com/android/adaptive-apps-samples/tree/main)
 - Consumer patch(es) applied before configuring the build: `adaptive-apps-samples-xr-upgrade.patch adaptive-apps-samples-xr-spatial-previews.patch adaptive-apps-samples-coil-fake-images.patch` (idempotent — auto-skipped once the change lands upstream).
 
+> [!WARNING]
+> 1 preview(s) failed to render in the latest update (1 with no prior baseline to retain). See **Render Failures** below.
+
+## Render Failures
+
+The render task completed but no PNG was produced for these previews. Entries with a prior baseline keep their previous image; the rest are absent from the gallery until a successful render lands.
+
+| Preview | Module | Function | Source | Baseline |
+|---------|--------|----------|--------|----------|
+| `jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.BackButtonScreenshot` | jetstream | `BackButtonScreenshot` | `src/screenshotTest/kotlin/com/google/jetstream/presentation/components/ComponentScreenshotTests.kt` | none |
+
 ## jetstream
 
 | Preview | Image |
 |---------|-------|
 | `InstallActivity` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/integration/jetstream-xr/renders/jetstream/activity__InstallActivity.png" width="150" /> |
 | `MainActivity` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/integration/jetstream-xr/renders/jetstream/activity__MainActivity.png" width="150" /> |
-| `BackButtonScreenshot` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/integration/jetstream-xr/renders/jetstream/BackButtonScreenshot-2e667f37.png" width="150" /> |
 | `ErrorScreenshot` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/integration/jetstream-xr/renders/jetstream/ErrorScreenshot-a461ee2b.png" width="150" /> |
 | `LoadingScreenshot` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/integration/jetstream-xr/renders/jetstream/LoadingScreenshot-f25393a3.png" width="150" /> |
 | `MovieCardScreenshot` | <img src="https://raw.githubusercontent.com/yschimke/compose-ai-tools-out/compose-preview/integration/jetstream-xr/renders/jetstream/MovieCardScreenshot-fb65058f.png" width="150" /> |

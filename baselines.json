@@ -15,14 +15,6 @@
     "sha256": "52496e2a0c7b13473b9cd2e58003925d1311efd2141ea47faee641ea22fe53a9",
     "sourceFile": null
   },
-  "jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.BackButtonScreenshot": {
-    "captureLabel": "",
-    "functionName": "BackButtonScreenshot",
-    "module": "jetstream",
-    "renderBasename": "BackButtonScreenshot-2e667f37.png",
-    "sha256": "c2a024767bee02f5e6783562ff02d66f82f5ad1a764cec9d080a08a21885d031",
-    "sourceFile": "src/screenshotTest/kotlin/com/google/jetstream/presentation/components/ComponentScreenshotTests.kt"
-  },
   "jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.ErrorScreenshot": {
     "captureLabel": "",
     "functionName": "ErrorScreenshot",
