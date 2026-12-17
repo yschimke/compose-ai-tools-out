@@ -1,11 +1,67 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-14T18:54:19.459Z",
+  "generatedAt": "2026-12-17T21:00:19.474Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "49d10418c5cd25c2cb4fe812d40e0a335cf86d0d",
+        "subject": "chore(main): release 2.113.0 (#6901)",
+        "at": "2026-12-17T20:39:43Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0463116850d5eb37678d47b188a82f16b59e16f7",
+        "subject": "feat(discovery): call a composable declared in an object through the object (#6907)",
+        "at": "2026-12-17T20:34:42Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e8152ff7ec254849b8be30dbbd88ef4b5ab5b105",
+        "subject": "fix(deps): update dependency org.gradle:gradle-tooling-api to v9.9.4 (#6905)",
+        "at": "2026-12-17T19:32:24Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "364414d43890cc7318b43478f7d60ee69f9d2e69",
+        "subject": "fix(discovery): accept a gated remember factory the component already opts into (#6903)",
+        "at": "2026-12-17T19:10:37Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "cc2453500bca0ddc8fe802aaa038577ad33290a6",
+        "subject": "fix(deps): update dependency com.google.protobuf:protobuf-java to v4.37.0 (#6898)",
+        "at": "2026-12-17T11:07:40Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0b7718ec13b5979a3173bb1b40a06e0a8621f637",
+        "subject": "fix(deps): update dependency io.github.classgraph:classgraph to v5.0.3 (#6896)",
+        "at": "2026-12-17T11:04:59Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f7df760e4086947d7736a06fd68621c731403ab1",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.112.0 (#6897)",
+        "at": "2026-12-17T10:52:01Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "5ac13d17cfc44434b1a886cd68aba05cd1bbda4f",
         "subject": "chore(main): release 2.112.0 (#6890)",
@@ -426,62 +482,6 @@
         "sha": "02a267b135324c7e40f3f8a4e92a0494f667176c",
         "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.3.0 (#6824)",
         "at": "2026-12-02T02:25:27Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "27029997ae10a750c09396cc382548724ce20ac7",
-        "subject": "fix(deps): update dependency com.github.luben:zstd-jni to v1.6.0-1 (#6823)",
-        "at": "2026-12-02T02:22:50Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f47c10708d87087920e5fde4ec713d5bbf226a2d",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.108.0 (#6822)",
-        "at": "2026-12-02T02:17:15Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "840bc4410a05bdcca30fdf319a9e8a8481362df3",
-        "subject": "chore(main): release 2.108.0 (#6817)",
-        "at": "2026-12-01T23:10:08Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ed41adc7d437184df7218ffa7552ee07f0ed0706",
-        "subject": "chore: prune design evidence that nothing references (#6801)",
-        "at": "2026-12-01T23:09:12Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e14eeb485cba341e7ba2be3aed84310345cf43e6",
-        "subject": "fix(serve): forward explicit Linux Vulkan ICD env vars to rc-gpui-render children (#6820)",
-        "at": "2026-12-01T23:04:27Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "57f1892201506fd8a36b284fb5badb74ee8f5abe",
-        "subject": "feat(serve): add rust-gpui Remote Compose player backend and RcGpuiServerRenderer (#6819)",
-        "at": "2026-12-01T22:34:41Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "4d33031ef7735bf086ddd46da41945a547230f55",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.107.3 (#6818)",
-        "at": "2026-12-01T22:19:04Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
