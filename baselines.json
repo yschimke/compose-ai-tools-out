@@ -15,6 +15,14 @@
     "sha256": "52496e2a0c7b13473b9cd2e58003925d1311efd2141ea47faee641ea22fe53a9",
     "sourceFile": null
   },
+  "jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.BackButtonScreenshot": {
+    "captureLabel": "",
+    "functionName": "BackButtonScreenshot",
+    "module": "jetstream",
+    "renderBasename": "BackButtonScreenshot-2e667f37.png",
+    "sha256": "c2a024767bee02f5e6783562ff02d66f82f5ad1a764cec9d080a08a21885d031",
+    "sourceFile": "src/screenshotTest/kotlin/com/google/jetstream/presentation/components/ComponentScreenshotTests.kt"
+  },
   "jetstream/com.google.jetstream.presentation.components.ComponentScreenshotTestsKt.ErrorScreenshot": {
     "captureLabel": "",
     "functionName": "ErrorScreenshot",
@@ -1108,7 +1116,7 @@
     "functionName": "JetStreamSpatialWorkspacePreview",
     "module": "jetstream",
     "renderBasename": "com.google.jetstream.presentation.xr.SpatialJetStreamPreviewsKt.JetStreamSpatialWorkspacePreview__composite.png",
-    "sha256": "c889b050462b7d74c9d814e4158c8168bacb9a4b02339f39bc448ded51cdf262",
+    "sha256": "112ebdfe3bc660256a4e8b3b0165570671e819fa7a23837f3de127f983ed64ca",
     "sourceFile": "src/main/java/com/google/jetstream/presentation/xr/SpatialJetStreamPreviews.kt"
   }
 }
