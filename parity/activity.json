@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-17T21:00:19.474Z",
+  "generatedAt": "2026-12-18T01:37:43.783Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "564f6ed65c13230f3b9d775ff123541f354f97da",
+        "subject": "chore(main): release 2.113.1 (#6909)",
+        "at": "2026-12-18T01:05:19Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "1375a385b2c98a50cb5d150e490dd3ca439840e4",
+        "subject": "fix(deps): update AndroidX Remote Compose to 1.0.0-alpha26 and Glance Wear to 1.0.0-alpha25 (#6906)",
+        "at": "2026-12-18T01:03:22Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "d26e9fb150428710c079a4c33361e43d7208ff10",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.113.0 (#6908)",
+        "at": "2026-12-17T23:21:04Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "49d10418c5cd25c2cb4fe812d40e0a335cf86d0d",
         "subject": "chore(main): release 2.113.0 (#6901)",
@@ -459,30 +483,6 @@
         "subject": "fix(bundle): remember a coordinate no repository serves matching bytes for (#6826)",
         "at": "2026-12-02T07:42:26Z",
         "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3c71bd1fd8be3c94a4d9c0ac2c5cd2dd63b83af2",
-        "subject": "chore(main): release 2.108.1 (#6825)",
-        "at": "2026-12-02T07:09:39Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3681aad0e41f6c8c950397ec9c92fcbddd36673a",
-        "subject": "fix(deps): update rc-players to 4.3.0 (#6821)",
-        "at": "2026-12-02T06:50:39Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "02a267b135324c7e40f3f8a4e92a0494f667176c",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.3.0 (#6824)",
-        "at": "2026-12-02T02:25:27Z",
-        "author": "renovate[bot]",
         "previewIds": [],
         "components": []
       }
