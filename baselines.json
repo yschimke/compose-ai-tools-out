@@ -1892,7 +1892,7 @@
     "functionName": "ShadowStickerCroppedPreview",
     "module": "samples:cmp",
     "renderBasename": "ShadowStickerCroppedPreview_Shadow_cropped-bc08dd3c.png",
-    "sha256": "d88bb9171bd4a6a977db1c01cba20f496b9fd2137863be1407b498f4e64e8b7c",
+    "sha256": "34fb92c0e61b9c57051d3a4a79ec37f8f9650230547fce04a773c7f79bae729c",
     "sourceFile": "src/main/kotlin/com/example/samplecmp/CaptureGutterPreviews.kt"
   },
   "samples:cmp/com.example.samplecmp.CaptureGutterPreviewsKt.ShadowStickerGutteredAnimatedPreview_Shadow guttered motion": {
@@ -1900,7 +1900,7 @@
     "functionName": "ShadowStickerGutteredAnimatedPreview",
     "module": "samples:cmp",
     "renderBasename": "ShadowStickerGutteredAnimatedPreview_Shadow_guttered_motion-3dbada81.gif",
-    "sha256": "1330970c53debbb3fc31f32b5ca29153d8c2e89c05bf64a7655c0ae10fd9a70f",
+    "sha256": "6e85dae7fdc8b9484ca1cbaac47a90026952ba0493031c1f74a2fd3d014a9763",
     "sourceFile": "src/main/kotlin/com/example/samplecmp/CaptureGutterPreviews.kt"
   },
   "samples:cmp/com.example.samplecmp.CaptureGutterPreviewsKt.ShadowStickerGutteredPreview_Shadow guttered": {
@@ -1908,7 +1908,7 @@
     "functionName": "ShadowStickerGutteredPreview",
     "module": "samples:cmp",
     "renderBasename": "ShadowStickerGutteredPreview_Shadow_guttered-e26176a9.png",
-    "sha256": "b9cf633dbee2b321fe9b71afba0107958cb5c3a0e36fbe601039f2932bad50b9",
+    "sha256": "473a05a6c6774253a50ac7ec5170e7485ffd07077c8552e9d001372dfb02dd9a",
     "sourceFile": "src/main/kotlin/com/example/samplecmp/CaptureGutterPreviews.kt"
   },
   "samples:cmp/com.example.samplecmp.FontScalePreviewsKt.FontScale100Preview_Font scale 1.0x": {
@@ -2628,7 +2628,7 @@
     "functionName": "SlottedCardSlotsSticker",
     "module": "samples:design-catalog-m3",
     "renderBasename": "SlottedCardSlotsSticker_Dark-7d7d04df.png",
-    "sha256": "3215776967b7b8c526f7230ac785c3684866b66592e03bcdee6456ec0a58e9cf",
+    "sha256": "49e5aa54f001c6e8d4fd13dc73d3834892c1c7f9efa93cd917f6ab861536f633",
     "sourceFile": "src/main/kotlin/com/example/designcatalogm3/CatalogContainment.kt"
   },
   "samples:design-catalog-m3/com.example.designcatalogm3.CatalogContainmentKt.SlottedCardSlotsSticker_Light": {
@@ -2636,7 +2636,7 @@
     "functionName": "SlottedCardSlotsSticker",
     "module": "samples:design-catalog-m3",
     "renderBasename": "SlottedCardSlotsSticker_Light-b0c4dbe9.png",
-    "sha256": "b45f8b432a85954c31e94600667ec77a709b5cdc9eb7387f3bbcaef248125952",
+    "sha256": "f7caff82eed5e5ce97eb3fc4df7eff40ce9223b5b8ff843be40e67e3a1573e41",
     "sourceFile": "src/main/kotlin/com/example/designcatalogm3/CatalogContainment.kt"
   },
   "samples:design-catalog-m3/com.example.designcatalogm3.CatalogContainmentKt.SlottedCardSticker_Dark": {
@@ -2644,7 +2644,7 @@
     "functionName": "SlottedCardSticker",
     "module": "samples:design-catalog-m3",
     "renderBasename": "SlottedCardSticker_Dark-c256794e.png",
-    "sha256": "6553e46591e659e01311017894de85e9658e84daecb4ad78a59572b81f577ad2",
+    "sha256": "24f6d288b4f2176dcab52eb50fd1439720cd4e83f62003ea42e29097ba608d97",
     "sourceFile": "src/main/kotlin/com/example/designcatalogm3/CatalogContainment.kt"
   },
   "samples:design-catalog-m3/com.example.designcatalogm3.CatalogContainmentKt.SlottedCardSticker_Light": {
@@ -2652,7 +2652,7 @@
     "functionName": "SlottedCardSticker",
     "module": "samples:design-catalog-m3",
     "renderBasename": "SlottedCardSticker_Light-6bd99524.png",
-    "sha256": "0c4c97e87f4f911eb2f1de3e01034c7b33716a6b65c50c362849976e3127869c",
+    "sha256": "ddc18648af6c2bde8682847b82e0887743e786ea5f72dfbe8d7340578f95aa72",
     "sourceFile": "src/main/kotlin/com/example/designcatalogm3/CatalogContainment.kt"
   },
   "samples:design-catalog-m3/com.example.designcatalogm3.CatalogI18nKt.FilledButtonLargeFont_Dark": {
@@ -2676,7 +2676,7 @@
     "functionName": "SlottedCardArabic",
     "module": "samples:design-catalog-m3",
     "renderBasename": "SlottedCardArabic_Dark-809540c4.png",
-    "sha256": "a5629df26ee7c8b4e15c5edd117e467b6f78c560bc6e2979482261947b98dcb6",
+    "sha256": "9572915a67f3a86697367e53802f5ab94b82845c6f468a692cc7f22dfb34cd34",
     "sourceFile": "src/main/kotlin/com/example/designcatalogm3/CatalogI18n.kt"
   },
   "samples:design-catalog-m3/com.example.designcatalogm3.CatalogI18nKt.SlottedCardArabic_Light": {
@@ -2684,7 +2684,7 @@
     "functionName": "SlottedCardArabic",
     "module": "samples:design-catalog-m3",
     "renderBasename": "SlottedCardArabic_Light-2266d195.png",
-    "sha256": "d9228a19169b4caa48ab18c9e409d74c5f32e135c17d3a2e90d6a451de4401ba",
+    "sha256": "93014c17b27d44e87449cc6ca1ea1e4d6e6d7773320736df86fa24e44ed8ae20",
     "sourceFile": "src/main/kotlin/com/example/designcatalogm3/CatalogI18n.kt"
   },
   "samples:design-catalog-m3/com.example.designcatalogm3.CatalogI18nKt.SwitchOnLargeFont_Dark": {
@@ -2900,7 +2900,7 @@
     "functionName": "AppScaffoldTemplate",
     "module": "samples:design-catalog-m3",
     "renderBasename": "AppScaffoldTemplate_Dark-620c9d61.png",
-    "sha256": "31d29b18085a659fcb844907b5d73e1e2dedc049617328f930a22098e729f448",
+    "sha256": "bb19536c3739cb0356cbed143a16a6695e501ab7d580827da32b8459075f9355",
     "sourceFile": "src/main/kotlin/com/example/designcatalogm3/CatalogTemplates.kt"
   },
   "samples:design-catalog-m3/com.example.designcatalogm3.CatalogTemplatesKt.AppScaffoldTemplate_Light": {
@@ -2908,7 +2908,7 @@
     "functionName": "AppScaffoldTemplate",
     "module": "samples:design-catalog-m3",
     "renderBasename": "AppScaffoldTemplate_Light-8f254cf4.png",
-    "sha256": "14a82d7db39f8b026774faef1e17adcaf5ef3c0d8ddaf05f44061b0ecc0e60bd",
+    "sha256": "a51b6e946e9822360148db290690afc22d3d05b9f764728bfcce877172c0367b",
     "sourceFile": "src/main/kotlin/com/example/designcatalogm3/CatalogTemplates.kt"
   },
   "samples:design-catalog-m3/com.example.designcatalogm3.CatalogTextFieldsKt.TextFieldSticker_Dark": {
@@ -3588,7 +3588,7 @@
     "functionName": "RemoteTexturedCubeInteractionPreview",
     "module": "samples:remotecompose",
     "renderBasename": "RemoteTexturedCubeInteractionPreview-73417cf7.png",
-    "sha256": "99459f112afd99fad4ea54eb491f494cdee6a36271769578fbeccd517cfd2929",
+    "sha256": "6292acd2777b39d038a16be15d1fdef129538f15bd1c4d89790b940c375bb06c",
     "sourceFile": "src/main/kotlin/com/example/sampleremotecompose/Previews.kt"
   },
   "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteTexturedCubeInteractionPreview#1": {
@@ -3596,7 +3596,7 @@
     "functionName": "RemoteTexturedCubeInteractionPreview",
     "module": "samples:remotecompose",
     "renderBasename": "RemoteTexturedCubeInteractionPreview-73417cf7.gif",
-    "sha256": "830723614b0a338a707e78e133f4132bf0d787e8237811f0dbd7c87aa264512c",
+    "sha256": "47326def9cca4a9c400ec3969988992fd4ae1688ae60082650dd19cc1aab120e",
     "sourceFile": "src/main/kotlin/com/example/sampleremotecompose/Previews.kt"
   },
   "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteTexturedCubePreview": {
@@ -3604,7 +3604,7 @@
     "functionName": "RemoteTexturedCubePreview",
     "module": "samples:remotecompose",
     "renderBasename": "RemoteTexturedCubePreview-3d91fa07.png",
-    "sha256": "99459f112afd99fad4ea54eb491f494cdee6a36271769578fbeccd517cfd2929",
+    "sha256": "6292acd2777b39d038a16be15d1fdef129538f15bd1c4d89790b940c375bb06c",
     "sourceFile": "src/main/kotlin/com/example/sampleremotecompose/Previews.kt"
   },
   "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteWallCardPreview": {
