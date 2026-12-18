@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-18T01:37:43.783Z",
+  "generatedAt": "2026-12-18T08:13:13.870Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "a36d5366625389adfebe0ee6a0ad99722437ff4d",
+        "subject": "chore(main): release 2.113.2 (#6912)",
+        "at": "2026-12-18T07:45:48Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a6e40045aa4e19fa9f2f997bbcd5e5465d92a97b",
+        "subject": "fix(deps): update compose-preview-daemon to 3.30.6 (#6911)",
+        "at": "2026-12-18T07:39:51Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "29012b6bb6a86f3bcd357f2f7b5d9190d1d0a5a7",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.113.1 (#6910)",
+        "at": "2026-12-18T06:49:10Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "564f6ed65c13230f3b9d775ff123541f354f97da",
         "subject": "chore(main): release 2.113.1 (#6909)",
@@ -458,30 +482,6 @@
         "sha": "5ae0a64703d11bf463b8c571dbb002f2721e4926",
         "subject": "docs(site): upgrade preview.coo.ee/start/ into suite marketing hub (#6830)",
         "at": "2026-12-02T12:40:17Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "74946d6637b70933cedd4ea7df6474875fb6e270",
-        "subject": "feat(cli): forward server/simulator without auto-downloading, drop serve-wasm fork and moved docs (#6829)",
-        "at": "2026-12-02T08:51:03Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "dc1062bb664a840889c9b0813b16000ab1c93b3d",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.108.1 (#6828)",
-        "at": "2026-12-02T07:47:21Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c2fe932f531ef590ed6aefc487eecaf1bac9f7b7",
-        "subject": "fix(bundle): remember a coordinate no repository serves matching bytes for (#6826)",
-        "at": "2026-12-02T07:42:26Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
