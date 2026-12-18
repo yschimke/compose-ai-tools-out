@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "421f0ea4c83c3ec81faa1ab66068d00c8fef943a",
+    "generatedFrom": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
     "previews": {
         "samples:android-alpha/com.example.samplealpha.FocusRingPreviewsKt.FocusOverlayPreview_Focus Overlay": {
             "path": "renders/samples:android-alpha/FocusOverlayPreview_Focus_Overlay-30b93fa8.png",
@@ -3720,6 +3720,13 @@
             "path": "renders/samples:cmp/ShadowStickerCroppedPreview_Shadow_cropped-bc08dd3c.png",
             "versions": [
                 {
+                    "blob": "6fb069b179b24216bd0c61d2a5cfe01df7c30216",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
+                {
                     "blob": "8882a1247c7baf31b2ce0f4fe389c88f788f4c46",
                     "commit": "610b25d8ef1b33830c6b1caa58f9952679c9c142",
                     "date": "2026-12-14T08:15:43Z",
@@ -3727,13 +3734,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples:cmp/com.example.samplecmp.CaptureGutterPreviewsKt.ShadowStickerGutteredAnimatedPreview_Shadow guttered motion": {
             "path": "renders/samples:cmp/ShadowStickerGutteredAnimatedPreview_Shadow_guttered_motion-3dbada81.gif",
             "versions": [
+                {
+                    "blob": "f43c885b125ab4e68fa1d341b33cb2d458314b29",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
                 {
                     "blob": "8c4bcefa0e134e3a49777bfe10d999a0cee8d51b",
                     "commit": "610b25d8ef1b33830c6b1caa58f9952679c9c142",
@@ -3742,13 +3756,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples:cmp/com.example.samplecmp.CaptureGutterPreviewsKt.ShadowStickerGutteredPreview_Shadow guttered": {
             "path": "renders/samples:cmp/ShadowStickerGutteredPreview_Shadow_guttered-e26176a9.png",
             "versions": [
+                {
+                    "blob": "6a54663395e295cdc2e3513a937d11eb39f22fee",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
                 {
                     "blob": "d671a74104321b4c024e581704bb67f254360675",
                     "commit": "610b25d8ef1b33830c6b1caa58f9952679c9c142",
@@ -3757,7 +3778,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -5114,6 +5135,13 @@
             "path": "renders/samples:design-catalog-m3/SlottedCardSlotsSticker_Dark-7d7d04df.png",
             "versions": [
                 {
+                    "blob": "6b1ab836c8f7f3c0a0bbef67b819d1f6fff53a48",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
+                {
                     "blob": "3b9fed23fa8f4c841e2f740a06e745884a070a51",
                     "commit": "feb96077f6b650e0b1b238f74fbf6cab3fec801e",
                     "date": "2026-11-23T11:17:29Z",
@@ -5121,13 +5149,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples:design-catalog-m3/com.example.designcatalogm3.CatalogContainmentKt.SlottedCardSlotsSticker_Light": {
             "path": "renders/samples:design-catalog-m3/SlottedCardSlotsSticker_Light-b0c4dbe9.png",
             "versions": [
+                {
+                    "blob": "971aebc4bd408ab5df2984b6665e730164f168c5",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
                 {
                     "blob": "603c7d12ed49263af42bf69ae9cbca36bf8bc76e",
                     "commit": "feb96077f6b650e0b1b238f74fbf6cab3fec801e",
@@ -5136,13 +5171,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples:design-catalog-m3/com.example.designcatalogm3.CatalogContainmentKt.SlottedCardSticker_Dark": {
             "path": "renders/samples:design-catalog-m3/SlottedCardSticker_Dark-c256794e.png",
             "versions": [
+                {
+                    "blob": "615c2f12acbac2f8a13beb33e8e3976e2089a4af",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
                 {
                     "blob": "6e439438e2791ccaffd95e92b252e5b2b2bd56bc",
                     "commit": "feb96077f6b650e0b1b238f74fbf6cab3fec801e",
@@ -5151,13 +5193,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples:design-catalog-m3/com.example.designcatalogm3.CatalogContainmentKt.SlottedCardSticker_Light": {
             "path": "renders/samples:design-catalog-m3/SlottedCardSticker_Light-6bd99524.png",
             "versions": [
+                {
+                    "blob": "6ceb17930c46509bdbd92b373e797b358b1760eb",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
                 {
                     "blob": "0de29132cf1341f365d2688a9f0dce729df09c1d",
                     "commit": "feb96077f6b650e0b1b238f74fbf6cab3fec801e",
@@ -5166,7 +5215,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -5204,6 +5253,13 @@
             "path": "renders/samples:design-catalog-m3/SlottedCardArabic_Dark-809540c4.png",
             "versions": [
                 {
+                    "blob": "4870c283314fc60c7647078955401af4d2f8484d",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
+                {
                     "blob": "ef198f56405a0e55a2f4edcfaf873f914756d915",
                     "commit": "feb96077f6b650e0b1b238f74fbf6cab3fec801e",
                     "date": "2026-11-23T11:17:29Z",
@@ -5211,13 +5267,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples:design-catalog-m3/com.example.designcatalogm3.CatalogI18nKt.SlottedCardArabic_Light": {
             "path": "renders/samples:design-catalog-m3/SlottedCardArabic_Light-2266d195.png",
             "versions": [
+                {
+                    "blob": "f7d9ae6133fa8986e1ead876f7f3b3aa8d367160",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
                 {
                     "blob": "07834d1ca266a9411e45537362eb98b087e9887f",
                     "commit": "feb96077f6b650e0b1b238f74fbf6cab3fec801e",
@@ -5226,7 +5289,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -5638,6 +5701,13 @@
             "path": "renders/samples:design-catalog-m3/AppScaffoldTemplate_Dark-620c9d61.png",
             "versions": [
                 {
+                    "blob": "06fdcc291a9f09a464bcf53837d8e00c318282d6",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
+                {
                     "blob": "d18987b5d1f09ebcce00cd6bd58531f736080b3f",
                     "commit": "3c1525a152f6d18b5b92e2d5f849243cf6ab347a",
                     "date": "2026-11-25T08:10:05Z",
@@ -5652,13 +5722,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
         "samples:design-catalog-m3/com.example.designcatalogm3.CatalogTemplatesKt.AppScaffoldTemplate_Light": {
             "path": "renders/samples:design-catalog-m3/AppScaffoldTemplate_Light-8f254cf4.png",
             "versions": [
+                {
+                    "blob": "8719f94cd9c28faa51a0fe32e61fa775f704220c",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
                 {
                     "blob": "f3729dda4c66ce83c26d56854ae8d577b4273b41",
                     "commit": "3c1525a152f6d18b5b92e2d5f849243cf6ab347a",
@@ -5674,7 +5751,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -6942,6 +7019,13 @@
             "path": "renders/samples:remotecompose/RemoteTexturedCubeInteractionPreview-73417cf7.png",
             "versions": [
                 {
+                    "blob": "16b7ae8a2b163197cd7308a59c5fe03e32f03acd",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
+                {
                     "blob": "13135aafe5cd544044284a48f6e105b433697b8f",
                     "commit": "421f0ea4c83c3ec81faa1ab66068d00c8fef943a",
                     "date": "2026-12-14T10:37:13Z",
@@ -6949,13 +7033,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteTexturedCubeInteractionPreview#1": {
             "path": "renders/samples:remotecompose/RemoteTexturedCubeInteractionPreview-73417cf7.gif",
             "versions": [
+                {
+                    "blob": "ae81ce59e55f20a3f8ef943ff2382d43aa562183",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
                 {
                     "blob": "1047dbc3b84b0bb839a4295c4f65c56090441b80",
                     "commit": "421f0ea4c83c3ec81faa1ab66068d00c8fef943a",
@@ -6964,13 +7055,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples:remotecompose/com.example.sampleremotecompose.PreviewsKt.RemoteTexturedCubePreview": {
             "path": "renders/samples:remotecompose/RemoteTexturedCubePreview-3d91fa07.png",
             "versions": [
+                {
+                    "blob": "16b7ae8a2b163197cd7308a59c5fe03e32f03acd",
+                    "commit": "50374ad8eb6f714eb4e2d96d46abe7dba9825af6",
+                    "date": "2026-12-18T01:42:41Z",
+                    "sourceSha": "564f6ed6",
+                    "commits": 1
+                },
                 {
                     "blob": "13135aafe5cd544044284a48f6e105b433697b8f",
                     "commit": "421f0ea4c83c3ec81faa1ab66068d00c8fef943a",
@@ -6979,7 +7077,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
