@@ -1,11 +1,67 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-18T08:13:13.870Z",
+  "generatedAt": "2026-12-19T03:46:56.184Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "423e62a25ca2f7e45bb0fc81a402dbd97da306a1",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.13.3 (#6900)",
+        "at": "2026-12-19T03:39:38Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "33520ec73e575711ebf87890e1d36e32bca08041",
+        "subject": "chore(renovate): skip rc-players 4.13.3 (#6918)",
+        "at": "2026-12-19T03:30:18Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "83bdd39c93032df32fe592a120a3a779462ac16e",
+        "subject": "chore(deps): update gradle to v9.9.4 (#6904)",
+        "at": "2026-12-19T03:16:37Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2f99b963f0613284bd0d4a71921858c183bf7833",
+        "subject": "fix(deps): update dependency com.github.luben:zstd-jni to v1.6.0-2 (#6917)",
+        "at": "2026-12-19T03:12:33Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e9077143dff9216680c960b0da73d41745a60ceb",
+        "subject": "chore(deps): bump the actions-minor group across 1 directory with 6 updates (#6895)",
+        "at": "2026-12-19T03:02:42Z",
+        "author": "dependabot[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "325d283fccc07cc167dbaa222c2f87b3eba97a6e",
+        "subject": "fix(a11y): skip activity and app tour previews in the daemon ATF fetch (#6913)",
+        "at": "2026-12-18T11:39:00Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "fa133ca75aa25d34450d05e1a3f063da89cf6702",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.113.2 (#6914)",
+        "at": "2026-12-18T10:51:59Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "a36d5366625389adfebe0ee6a0ad99722437ff4d",
         "subject": "chore(main): release 2.113.2 (#6912)",
@@ -427,62 +483,6 @@
         "subject": "chore(ci): update the design-artifacts export driver to v2.109.0 (#6837)",
         "at": "2026-12-03T03:06:23Z",
         "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "decb20c6f28abd22a7252f4f0939121d15dc2a40",
-        "subject": "chore(deps): bump the actions-minor group with 4 updates (#6831)",
-        "at": "2026-12-03T03:02:48Z",
-        "author": "dependabot[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8a06c7e7fbfc20928851f5cd38d1b61c96d201bc",
-        "subject": "chore(main): release 2.109.0 (#6827)",
-        "at": "2026-12-02T21:31:11Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6140b73158ac3093ee99b78d44f20ab5720258a1",
-        "subject": "fix(deps): update dependency com.android.tools.emulator:proto to v32.5.3 (#6836)",
-        "at": "2026-12-02T21:24:33Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "dafb9769cc6d4cbe27d55914eca0ef49f794b0e7",
-        "subject": "fix(deps): update agp to v9.5.3 (#6834)",
-        "at": "2026-12-02T21:22:19Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ec104ea0b1977ddb6b1d2839f647a465248166ad",
-        "subject": "fix(render-host): read only daemon outputs inside the session's workspace (#6833)",
-        "at": "2026-12-02T21:13:45Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c3c96461ddceedc78e4f9aee92eacd185f3b7e28",
-        "subject": "fix(deps): update ktor to v3.6.2 (#6832)",
-        "at": "2026-12-02T12:54:09Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5ae0a64703d11bf463b8c571dbb002f2721e4926",
-        "subject": "docs(site): upgrade preview.coo.ee/start/ into suite marketing hub (#6830)",
-        "at": "2026-12-02T12:40:17Z",
-        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       }
