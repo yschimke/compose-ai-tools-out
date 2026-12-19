@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-19T12:46:02.978Z",
+  "generatedAt": "2026-12-19T12:56:36.128Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "ef2fa6204643d11dd2b4e810df2332d37dcfb6e1",
+        "subject": "fix(deps): update rc-players (#6919)",
+        "at": "2026-12-19T12:42:02Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "71a299b1c2f03c89d67e8855281fac0004e4602b",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.113.3 (#6920)",
+        "at": "2026-12-19T12:24:00Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "5141363eebcfa248bf9cc041133c249c2a932340",
         "subject": "chore(main): release 2.113.3 (#6915)",
@@ -466,22 +482,6 @@
         "sha": "e30a98951247dccc1f568644804a50d3a73bd5d2",
         "subject": "fix: treat the per-tool compose-render plugin as providing the MCP server (#6842)",
         "at": "2026-12-03T13:40:21Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5f568c1fcef8a85ade95cc11aa48ebe95c099fc8",
-        "subject": "chore(deps): bump ruby/setup-ruby from 1.344.0 to 1.345.0 in the actions-minor group (#6840)",
-        "at": "2026-12-03T11:25:00Z",
-        "author": "dependabot[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b7e93957f2f7694f82d58c976892e829b31c10d0",
-        "subject": "docs: install the per-tool plugins in Antigravity and OpenCode (#6841)",
-        "at": "2026-12-03T11:23:46Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
