@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-19T12:56:36.128Z",
+  "generatedAt": "2026-12-19T14:58:39.801Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "5110bbf63293def59ab23ee2413e2d404b39fb18",
+        "subject": "chore(main): release 2.113.4 (#6922)",
+        "at": "2026-12-19T14:21:29Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "5db60f9f03d30f5e3271b88b90794be143937453",
+        "subject": "fix(deps): update compose-preview-daemon to 3.30.8 (#6923)",
+        "at": "2026-12-19T13:39:24Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "790e0ac7f4e6329be46a8290a7cbe4b3987ca476",
+        "subject": "fix(deps): update compose-preview-daemon to 3.30.7 (#6921)",
+        "at": "2026-12-19T13:00:26Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "ef2fa6204643d11dd2b4e810df2332d37dcfb6e1",
         "subject": "fix(deps): update rc-players (#6919)",
@@ -458,30 +482,6 @@
         "sha": "2e8fdb042c058109632ecc8526c3a341a5a15aca",
         "subject": "ci: use shared no-agent-attribution action from renovate-config (#6846)",
         "at": "2026-12-04T09:17:25Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "81839f312d1ce9e9302876fa6ac4c1f2148a504b",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.5.1 (#6845)",
-        "at": "2026-12-04T03:49:52Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "dc8489a9b3c5094749d852182a73cc0d35e4dbc2",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.2 (#6844)",
-        "at": "2026-12-03T22:39:09Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e30a98951247dccc1f568644804a50d3a73bd5d2",
-        "subject": "fix: treat the per-tool compose-render plugin as providing the MCP server (#6842)",
-        "at": "2026-12-03T13:40:21Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
