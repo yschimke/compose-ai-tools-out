@@ -7,7 +7,7 @@
     "ref": "main",
     "module": "samples:design-catalog-wear-m3"
   },
-  "generatedAt": "2026-12-20T22:12:13.429Z",
+  "generatedAt": "2026-12-20T22:32:37.070Z",
   "mappings": [
     {
       "componentId": "Button/Filled",
