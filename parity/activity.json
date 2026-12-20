@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-19T22:16:15.162Z",
+  "generatedAt": "2026-12-20T05:10:37.402Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "bcd28c8417a87dc3f85878a3f884656ffded9eeb",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.18.1 (#6931)",
+        "at": "2026-12-20T05:03:15Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "7e294278f5fbfa6ea313aa3cfb50d8263075d834",
+        "subject": "fix(discovery): include locale in multipreview variant suffixes (#6930)",
+        "at": "2026-12-20T00:34:31Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "32c1e1687ed90cd260d956010c78ae8bb858405f",
+        "subject": "ci(security): validate handoff PR number and gate claude workflow on author association (#6929)",
+        "at": "2026-12-19T22:09:47Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "5abef629ee4607efd7290e61643d6b58b231528e",
         "subject": "ci: resolve Gradle dependencies through gradle-central-mirror and coo.ee Maven cache (#6928)",
@@ -459,30 +483,6 @@
         "subject": "chore(main): release 2.109.1 (#6843)",
         "at": "2026-12-06T21:19:30Z",
         "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "06c2e76fb9240ca9fc7ee274873b855886afee24",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.6.0 (#6851)",
-        "at": "2026-12-06T13:43:00Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0833fa3ee4f2ed73c70c2a4f78aa1b9d7dd01237",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.5.2 (#6850)",
-        "at": "2026-12-04T20:44:33Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "042a79f0ce1adfef16c3e7d1130def7318a23061",
-        "subject": "chore(deps): update gradle to v9.9.3 (#6848)",
-        "at": "2026-12-04T16:10:38Z",
-        "author": "renovate[bot]",
         "previewIds": [],
         "components": []
       }
