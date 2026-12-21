@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-21T06:21:57.545Z",
+  "generatedAt": "2026-12-21T18:14:22.612Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "cea9d39222857dd28538e4ee4b836e330ab986ce",
+        "subject": "chore(deps): bump the actions-minor group with 2 updates (#6947)",
+        "at": "2026-12-21T18:07:08Z",
+        "author": "dependabot[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "21353b1cf71f1ef33c278d3c420511df0d22ea30",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.115.2 (#6944)",
+        "at": "2026-12-21T06:37:39Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "bec82c3b971e1327735236519ad61921667539f9",
         "subject": "chore(main): release 2.115.2 (#6943)",
@@ -466,22 +482,6 @@
         "sha": "2c190e28256cb471f64adb382333b568e8a7292c",
         "subject": "fix(deps): update metro to v1.6.1 (#6872)",
         "at": "2026-12-11T03:09:25Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "03bb76122d3f48620a337ece055d9dbac24350aa",
-        "subject": "chore(deps): bump the actions-minor group across 1 directory with 3 updates (#6869)",
-        "at": "2026-12-11T03:06:28Z",
-        "author": "dependabot[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "716fca1ad2473f63953e92aaea287fed6c167125",
-        "subject": "fix(deps): update roborazzi to v1.81.0 (#6875)",
-        "at": "2026-12-10T06:48:19Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
