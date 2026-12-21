@@ -1,11 +1,51 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-20T23:18:04.491Z",
+  "generatedAt": "2026-12-21T01:43:21.758Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "bec82c3b971e1327735236519ad61921667539f9",
+        "subject": "chore(main): release 2.115.2 (#6943)",
+        "at": "2026-12-21T01:23:29Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "036d8da4b388bdeead2c9971dbd5a9e71b68dae0",
+        "subject": "fix(remotecompose-json): compile JPEG resources.bitmaps by re-encoding them as PNG (#6942)",
+        "at": "2026-12-21T01:21:12Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "789f7e6b2d004bd2ec5cc569eca9a0e84d4bc72a",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.115.1 (#6941)",
+        "at": "2026-12-20T23:44:30Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2452b40fead766df335c3df3889154f223323982",
+        "subject": "chore(main): release 2.115.1 (#6940)",
+        "at": "2026-12-20T23:40:55Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2b2ea9c5fcd41e7edc86ae1e2f3b4372eccb5c7e",
+        "subject": "fix(deps): update dependency @design-parity/export-driver to v1.19.1 (#6938)",
+        "at": "2026-12-20T23:34:06Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "1d6b0bf9d4936b213be79fd244f250c1fd324ef0",
         "subject": "fix(deps): update dependency @design-parity/export-driver to v1.19.1 (#6939)",
@@ -443,46 +483,6 @@
         "subject": "fix(deps): update roborazzi to v1.81.0 (#6875)",
         "at": "2026-12-10T06:48:19Z",
         "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2e44d613a12c21e3accb8b3bca09206d95ef5aae",
-        "subject": "fix(deps): update androidx to v1.0.0-alpha23 (#6871)",
-        "at": "2026-12-09T23:45:42Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3861fad8c91b4f140c50a2acbfb2ab427f51e630",
-        "subject": "fix(deps): update dependency org.checkerframework:checker-qual to v4.5.0 (#6867)",
-        "at": "2026-12-08T19:56:38Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "795c9fe127802ca7e21477cc3dd01e57ffbcba38",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.109.2 (#6865)",
-        "at": "2026-12-08T10:51:18Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1f55ee77ef319cb39e6a4ae10082d4d047091aab",
-        "subject": "chore(main): release 2.109.2 (#6853)",
-        "at": "2026-12-08T09:57:21Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b32c107d547551293fcb1661e71bd5c70f7440df",
-        "subject": "fix(deps): update rc-players-bom to v4.7.0 and Remote Compose to 1.0.0-alpha25 (#6862)",
-        "at": "2026-12-08T09:17:35Z",
-        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       }
