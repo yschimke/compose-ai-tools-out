@@ -1,11 +1,59 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-21T18:14:22.612Z",
+  "generatedAt": "2026-12-23T06:31:26.986Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "4d18c5d47064237a1c6a5be3a94dfd5560a213a6",
+        "subject": "chore(main): release 2.115.3 (#6948)",
+        "at": "2026-12-23T06:12:00Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "4e20c6a54be3b2edbd7170ac08b1ff0ff2aeac7e",
+        "subject": "build(samples): package the Wear sample with ClassGraph's duplicate license (#6952)",
+        "at": "2026-12-22T13:34:06Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2fd817e1abd7c478dc16bb85bf31aa1bd649ad1f",
+        "subject": "build(wear-preview): give the debug ui-test-manifest dependency a version (#6951)",
+        "at": "2026-12-22T13:25:31Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "957e3d94509d7341db1df36ac2a9eeab6ea5e256",
+        "subject": "chore(deps): bump the actions-minor group with 4 updates (#6949)",
+        "at": "2026-12-22T11:48:53Z",
+        "author": "dependabot[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "d3929b8d73724f1f6a3e4eda0c6b588b8a8953a4",
+        "subject": "fix(cli): ship bin/compose-render with its executable bit (#6950)",
+        "at": "2026-12-22T11:48:36Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "fdea26f180563b292dd64afb4dc35236789e639c",
+        "subject": "fix(deps): update dependency com.android.tools.screenshot:screenshot-validation-api to v0.0.1-alpha18 (#6945)",
+        "at": "2026-12-22T03:06:20Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "cea9d39222857dd28538e4ee4b836e330ab986ce",
         "subject": "chore(deps): bump the actions-minor group with 2 updates (#6947)",
@@ -435,54 +483,6 @@
         "subject": "chore(main): release 2.110.1 (#6884)",
         "at": "2026-12-14T08:06:41Z",
         "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b9975be29dd4d6cd643de2b0ad8855664dbacb38",
-        "subject": "fix(gradle-plugin): find components inside singleton lambdas compiled by Kotlin 2.5 (#6883)",
-        "at": "2026-12-14T08:01:00Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5a952d3459c2fda9e8e49f0cd3de365d0cba2850",
-        "subject": "chore(main): release 2.110.0 (#6868)",
-        "at": "2026-12-13T15:46:32Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "633465c7c0a127db74923e204d1f09096d68b45a",
-        "subject": "feat(remotecompose-json): accept domain-qualified state names (#6880)",
-        "at": "2026-12-13T15:02:33Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3b9d6a9238dbf1bef8b37cb974dd6ed06473aaba",
-        "subject": "chore(deps): bump the actions-minor group with 2 updates (#6877)",
-        "at": "2026-12-12T03:03:55Z",
-        "author": "dependabot[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9cede4a8ee6c1e873141caf2e4267da8e297635f",
-        "subject": "chore(renovate): skip compose-bom 2026.12, kotlin 2.5.0, and cmp 1.13.0 (#6876)",
-        "at": "2026-12-11T03:36:55Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2c190e28256cb471f64adb382333b568e8a7292c",
-        "subject": "fix(deps): update metro to v1.6.1 (#6872)",
-        "at": "2026-12-11T03:09:25Z",
-        "author": "renovate[bot]",
         "previewIds": [],
         "components": []
       }
