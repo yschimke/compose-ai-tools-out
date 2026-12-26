@@ -4141,8 +4141,8 @@
   "library": [
     "androidx.wear.compose:compose-material3"
   ],
-  "renderer": "compose-preview 2.115.5-SNAPSHOT",
-  "generatedAt": "2026-12-26T11:55:36.641Z",
+  "renderer": "compose-preview 2.115.6-SNAPSHOT",
+  "generatedAt": "2026-12-26T17:36:55.939Z",
   "display": {
     "surface": "dark",
     "hero": "Template/TimeText/largeRound"

@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-26T11:55:39.782Z",
+  "generatedAt": "2026-12-26T17:36:59.583Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "afaf953f22125ca22a4ad56ee7fbf03f303e43da",
+        "subject": "chore(main): release 2.115.5 (#6978)",
+        "at": "2026-12-26T17:09:47Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "26354b2a83ff05f24a25247d05ddd5faca632609",
+        "subject": "fix: keep render-guest daemons within the guest's memory (#6977)",
+        "at": "2026-12-26T15:30:04Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "7641b6d19eb5de48b3d724f8aa128b5532df58a0",
+        "subject": "build: ask only the Plugin Portal for the ktfmt plugin (#6976)",
+        "at": "2026-12-26T12:22:27Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "5d8cfdc99ba6bc9dec755694e6011666756ae62d",
         "subject": "chore(ci): update the design-artifacts export driver to v2.115.4 (#6975)",
@@ -458,30 +482,6 @@
         "sha": "423e62a25ca2f7e45bb0fc81a402dbd97da306a1",
         "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.13.3 (#6900)",
         "at": "2026-12-19T03:39:38Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "33520ec73e575711ebf87890e1d36e32bca08041",
-        "subject": "chore(renovate): skip rc-players 4.13.3 (#6918)",
-        "at": "2026-12-19T03:30:18Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "83bdd39c93032df32fe592a120a3a779462ac16e",
-        "subject": "chore(deps): update gradle to v9.9.4 (#6904)",
-        "at": "2026-12-19T03:16:37Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2f99b963f0613284bd0d4a71921858c183bf7833",
-        "subject": "fix(deps): update dependency com.github.luben:zstd-jni to v1.6.0-2 (#6917)",
-        "at": "2026-12-19T03:12:33Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
