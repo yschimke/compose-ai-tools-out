@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-26T11:17:09.570Z",
+  "generatedAt": "2026-12-26T11:55:39.782Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "5d8cfdc99ba6bc9dec755694e6011666756ae62d",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.115.4 (#6975)",
+        "at": "2026-12-26T10:04:06Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "b61275161df4f54e9513989718f8ed4adc1e2de1",
         "subject": "test: move every test to TestBalloon (#6974)",
@@ -475,14 +483,6 @@
         "subject": "fix(deps): update dependency com.github.luben:zstd-jni to v1.6.0-2 (#6917)",
         "at": "2026-12-19T03:12:33Z",
         "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e9077143dff9216680c960b0da73d41745a60ceb",
-        "subject": "chore(deps): bump the actions-minor group across 1 directory with 6 updates (#6895)",
-        "at": "2026-12-19T03:02:42Z",
-        "author": "dependabot[bot]",
         "previewIds": [],
         "components": []
       }
