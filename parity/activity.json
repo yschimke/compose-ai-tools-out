@@ -1,11 +1,179 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-23T06:31:26.986Z",
+  "generatedAt": "2026-12-26T11:17:09.570Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "b61275161df4f54e9513989718f8ed4adc1e2de1",
+        "subject": "test: move every test to TestBalloon (#6974)",
+        "at": "2026-12-26T09:58:16Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "ace2ec10070bc8afbb94d935059bb59a26e72b5a",
+        "subject": "ci: confirm published versions, and report each upload on the release PR (#6973)",
+        "at": "2026-12-26T09:49:41Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "9d6ad02fd23cd79400fd4b0f1a01066f7c419e08",
+        "subject": "chore(main): release 2.115.4 (#6957)",
+        "at": "2026-12-26T08:43:10Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b0d87afd86147ba3bcf7e242193f83176ea25b95",
+        "subject": "ci: ask Maven Central again before a release takes the mirror's answer (#6972)",
+        "at": "2026-12-26T08:42:22Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "fe970eb4fd7bce1b6003492d7ed3e50760ea3c6b",
+        "subject": "ci: estimate releases from the BOM, and ask Google's mirror when Maven Central refuses (#6971)",
+        "at": "2026-12-26T08:35:18Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "be287a2c25a15c2d8c804c6afa7141b03b5aa90e",
+        "subject": "ci: compare built modules with Maven Central on the release PR (#6970)",
+        "at": "2026-12-26T08:18:50Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2553ac045f00431539b5375e6b4a352fdda356b9",
+        "subject": "ci: skip build-only changes in the publish plan and size each upload (#6969)",
+        "at": "2026-12-26T08:06:46Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "656cac6ac27346619ba3a0a1f7a41dfa7ef18c16",
+        "subject": "ci: leave test wiring out of the Maven publish plan (#6968)",
+        "at": "2026-12-26T07:57:56Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0a5eba4bb91942ddb741e67081d81df5ce71e465",
+        "subject": "fix(deps): update ktor to v3.6.3 (#6958)",
+        "at": "2026-12-26T03:51:47Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "86f63cc6601a5955d2ce53c82252090fddc55876",
+        "subject": "fix(deps): update androidx (#6955)",
+        "at": "2026-12-26T03:48:47Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "30afc6b1247f5ca718a715a1e7840136af06ab3f",
+        "subject": "fix(deps): update dependency org.jetbrains.skiko:skiko-awt to v0.158.0 (#6959)",
+        "at": "2026-12-26T03:42:52Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "5b04d3465135610f1a2059f6c72af7cd90743f7f",
+        "subject": "fix(deps): update dependency com.google.protobuf:protobuf-java to v4.37.1 (#6965)",
+        "at": "2026-12-26T00:53:09Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "880069c15fc4d0a280a8c793a2104ba8d42a5a60",
+        "subject": "fix(deps): update dependency org.jetbrains.kotlinx:kotlinx-datetime to v0.9.0 (#6966)",
+        "at": "2026-12-26T00:51:50Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f9d73bb6f5e7dfd10e7d0e37f6bf261f24eb6808",
+        "subject": "fix(deps): update dependency androidx.activity:activity-compose to v1.13.1 (#6964)",
+        "at": "2026-12-26T00:42:08Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "8be6324a26ec0c513a90c79c0000c382cda0d778",
+        "subject": "fix: find Robolectric's android-all in the render guest (#6963)",
+        "at": "2026-12-26T00:01:42Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2904e63f158c7158ed713b27274797aeb93535ca",
+        "subject": "fix: build theme-pin-runtime for Kotlin 2.2 (#6962)",
+        "at": "2026-12-24T16:34:18Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2f9b8d29ae72c5ff5fd4e7e2a416c36b51927cbd",
+        "subject": "build: run the JVM modules' tests on JUnit 6 (#6961)",
+        "at": "2026-12-24T15:12:27Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "82cf86c5380477a2318664fc66339c621a6ea321",
+        "subject": "ci: run the report schema check on Node 24 (#6960)",
+        "at": "2026-12-24T14:57:59Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3ee7979849016e8cd1c197316722618191162598",
+        "subject": "fix(apply): harden publish handoff validation and token cleanup (GHSA-545c-vgrf-2v7h) (#6956)",
+        "at": "2026-12-23T22:44:56Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "8c500c93abe60d44207157e89fc570e6c12be3d8",
+        "subject": "chore(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 in the actions-minor group (#6953)",
+        "at": "2026-12-23T22:02:56Z",
+        "author": "dependabot[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "7854b909b997a426338bb42c6cc6ff93027a095c",
+        "subject": "chore(ci): update the design-artifacts export driver to v2.115.3 (#6954)",
+        "at": "2026-12-23T10:58:28Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "4d18c5d47064237a1c6a5be3a94dfd5560a213a6",
         "subject": "chore(main): release 2.115.3 (#6948)",
@@ -315,174 +483,6 @@
         "subject": "chore(deps): bump the actions-minor group across 1 directory with 6 updates (#6895)",
         "at": "2026-12-19T03:02:42Z",
         "author": "dependabot[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "325d283fccc07cc167dbaa222c2f87b3eba97a6e",
-        "subject": "fix(a11y): skip activity and app tour previews in the daemon ATF fetch (#6913)",
-        "at": "2026-12-18T11:39:00Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "fa133ca75aa25d34450d05e1a3f063da89cf6702",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.113.2 (#6914)",
-        "at": "2026-12-18T10:51:59Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a36d5366625389adfebe0ee6a0ad99722437ff4d",
-        "subject": "chore(main): release 2.113.2 (#6912)",
-        "at": "2026-12-18T07:45:48Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a6e40045aa4e19fa9f2f997bbcd5e5465d92a97b",
-        "subject": "fix(deps): update compose-preview-daemon to 3.30.6 (#6911)",
-        "at": "2026-12-18T07:39:51Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "29012b6bb6a86f3bcd357f2f7b5d9190d1d0a5a7",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.113.1 (#6910)",
-        "at": "2026-12-18T06:49:10Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "564f6ed65c13230f3b9d775ff123541f354f97da",
-        "subject": "chore(main): release 2.113.1 (#6909)",
-        "at": "2026-12-18T01:05:19Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1375a385b2c98a50cb5d150e490dd3ca439840e4",
-        "subject": "fix(deps): update AndroidX Remote Compose to 1.0.0-alpha26 and Glance Wear to 1.0.0-alpha25 (#6906)",
-        "at": "2026-12-18T01:03:22Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d26e9fb150428710c079a4c33361e43d7208ff10",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.113.0 (#6908)",
-        "at": "2026-12-17T23:21:04Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "49d10418c5cd25c2cb4fe812d40e0a335cf86d0d",
-        "subject": "chore(main): release 2.113.0 (#6901)",
-        "at": "2026-12-17T20:39:43Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0463116850d5eb37678d47b188a82f16b59e16f7",
-        "subject": "feat(discovery): call a composable declared in an object through the object (#6907)",
-        "at": "2026-12-17T20:34:42Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e8152ff7ec254849b8be30dbbd88ef4b5ab5b105",
-        "subject": "fix(deps): update dependency org.gradle:gradle-tooling-api to v9.9.4 (#6905)",
-        "at": "2026-12-17T19:32:24Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "364414d43890cc7318b43478f7d60ee69f9d2e69",
-        "subject": "fix(discovery): accept a gated remember factory the component already opts into (#6903)",
-        "at": "2026-12-17T19:10:37Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "cc2453500bca0ddc8fe802aaa038577ad33290a6",
-        "subject": "fix(deps): update dependency com.google.protobuf:protobuf-java to v4.37.0 (#6898)",
-        "at": "2026-12-17T11:07:40Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0b7718ec13b5979a3173bb1b40a06e0a8621f637",
-        "subject": "fix(deps): update dependency io.github.classgraph:classgraph to v5.0.3 (#6896)",
-        "at": "2026-12-17T11:04:59Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f7df760e4086947d7736a06fd68621c731403ab1",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.112.0 (#6897)",
-        "at": "2026-12-17T10:52:01Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5ac13d17cfc44434b1a886cd68aba05cd1bbda4f",
-        "subject": "chore(main): release 2.112.0 (#6890)",
-        "at": "2026-12-14T18:28:17Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7b533440131b21e69746ec84f939801b6efba9f1",
-        "subject": "feat(ui-builder): publish a catalog's Remote JSON recipes in statusSemantics (#6889)",
-        "at": "2026-12-14T18:27:25Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3eb2bc770834064d80158bbe0e7915db735fdff1",
-        "subject": "build(samples): compile xr-glimmer against android-37.2 (#6887)",
-        "at": "2026-12-14T10:12:51Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c70c642c2c14127cf6a03b8eea614da05ebebe28",
-        "subject": "chore(main): release 2.111.0 (#6886)",
-        "at": "2026-12-14T10:05:39Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "663a1f981966a26c6fc7ab509e53befcd3555f1d",
-        "subject": "feat(remotecompose-json): colour tweens driven by state in the state profile (#6885)",
-        "at": "2026-12-14T09:47:35Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "4d2dc03cf9fa4e7184b422b0f3065138a2ceee74",
-        "subject": "chore(main): release 2.110.1 (#6884)",
-        "at": "2026-12-14T08:06:41Z",
-        "author": "github-actions[bot]",
         "previewIds": [],
         "components": []
       }
