@@ -1,11 +1,43 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-27T09:51:38.712Z",
+  "generatedAt": "2026-12-27T12:22:59.728Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "b0890879a3a846ca0939c48c6a2872274520567d",
+        "subject": "chore(main): release 2.116.0 (#6980)",
+        "at": "2026-12-27T12:10:48Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "5ebab2dc9110b3fa31a387bf9cc719b0463bae98",
+        "subject": "fix(cli): compose-preview's deprecation notice names commands compose-render accepts (#6983)",
+        "at": "2026-12-27T10:33:05Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "eac115a174633e828f25eae055fef026b30abdbd",
+        "subject": "feat(cli): compose-render refuses retired command names and names their replacement (#6982)",
+        "at": "2026-12-27T10:07:12Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "cf23283f4e02986fd0e38b74f102cd45f8f6f7f9",
+        "subject": "ci: re-probe Maven Central after a rate-limited readiness attempt (#6981)",
+        "at": "2026-12-27T09:48:34Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "6cb181fcf846b883dd7e2c80bfe45d512575cdcd",
         "subject": "fix: repair the release preview diff and avoid Maven Central 429s in design artifacts (#6979)",
@@ -450,38 +482,6 @@
         "sha": "790e0ac7f4e6329be46a8290a7cbe4b3987ca476",
         "subject": "fix(deps): update compose-preview-daemon to 3.30.7 (#6921)",
         "at": "2026-12-19T13:00:26Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ef2fa6204643d11dd2b4e810df2332d37dcfb6e1",
-        "subject": "fix(deps): update rc-players (#6919)",
-        "at": "2026-12-19T12:42:02Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "71a299b1c2f03c89d67e8855281fac0004e4602b",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.113.3 (#6920)",
-        "at": "2026-12-19T12:24:00Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5141363eebcfa248bf9cc041133c249c2a932340",
-        "subject": "chore(main): release 2.113.3 (#6915)",
-        "at": "2026-12-19T12:07:36Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "52cf4f58f08bd3484fafa50d0a5f8740681d85fa",
-        "subject": "fix(deps): update rc-players to 4.16.0 (#6916)",
-        "at": "2026-12-19T11:43:16Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
