@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-26T17:36:59.583Z",
+  "generatedAt": "2026-12-27T09:51:38.712Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "6cb181fcf846b883dd7e2c80bfe45d512575cdcd",
+        "subject": "fix: repair the release preview diff and avoid Maven Central 429s in design artifacts (#6979)",
+        "at": "2026-12-27T09:41:00Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "afaf953f22125ca22a4ad56ee7fbf03f303e43da",
         "subject": "chore(main): release 2.115.5 (#6978)",
@@ -475,14 +483,6 @@
         "subject": "fix(deps): update rc-players to 4.16.0 (#6916)",
         "at": "2026-12-19T11:43:16Z",
         "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "423e62a25ca2f7e45bb0fc81a402dbd97da306a1",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.13.3 (#6900)",
-        "at": "2026-12-19T03:39:38Z",
-        "author": "renovate[bot]",
         "previewIds": [],
         "components": []
       }
