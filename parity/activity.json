@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-27T12:22:59.728Z",
+  "generatedAt": "2026-12-28T06:23:36.261Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "7c1d236c0dddf5ab9c964470661c8617514dcc2e",
+        "subject": "test: let CI's mirrors appear in the bundle repositories test (#6984)",
+        "at": "2026-12-28T00:03:25Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "b0890879a3a846ca0939c48c6a2872274520567d",
         "subject": "chore(main): release 2.116.0 (#6980)",
@@ -474,14 +482,6 @@
         "sha": "5db60f9f03d30f5e3271b88b90794be143937453",
         "subject": "fix(deps): update compose-preview-daemon to 3.30.8 (#6923)",
         "at": "2026-12-19T13:39:24Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "790e0ac7f4e6329be46a8290a7cbe4b3987ca476",
-        "subject": "fix(deps): update compose-preview-daemon to 3.30.7 (#6921)",
-        "at": "2026-12-19T13:00:26Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
