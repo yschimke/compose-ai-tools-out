@@ -224,6 +224,15 @@
     "sha256": "dfb8e9cd4418e6f5198f45554af883916ee17bdc555af2a31a41ac48b6f907c9",
     "shape": "SQUIRCLE"
   },
+  "samples/android::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_launcher-shapes.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_xhdpi_launcher-shapes.png",
+    "resourceId": "mipmap/ic_launcher",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "007de7d5777966e5ccacca824c534d170ef12abb818c24222b188b51c2cce73e",
+    "shape": null
+  },
   "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_LEGACY.png": {
     "module": "samples/android",
     "qualifiers": "xhdpi",
@@ -341,6 +350,15 @@
     "sha256": "543b197e3461bba8a173f8572f2f59e7086dfd3a5c0586d22efb2df9f301f9d2",
     "shape": "SQUIRCLE"
   },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_launcher-shapes.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_launcher-shapes.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "ddfd72493ffa9703e1df623fb789a73dd265e0c571e2e5dcaf596d75eae96839",
+    "shape": null
+  },
   "samples/android::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_LEGACY.png": {
     "module": "samples/android",
     "qualifiers": "xhdpi",
@@ -457,6 +475,15 @@
     "resourceType": "ADAPTIVE_ICON",
     "sha256": "dfb8e9cd4418e6f5198f45554af883916ee17bdc555af2a31a41ac48b6f907c9",
     "shape": "SQUIRCLE"
+  },
+  "samples/android::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_launcher-shapes.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_round_xhdpi_launcher-shapes.png",
+    "resourceId": "mipmap/ic_launcher_round",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "007de7d5777966e5ccacca824c534d170ef12abb818c24222b188b51c2cce73e",
+    "shape": null
   },
   "samples/remotecompose::drawable/ic_launcher_background::renders/resources/drawable/ic_launcher_background_xhdpi.png": {
     "module": "samples/remotecompose",
@@ -611,6 +638,15 @@
     "sha256": "7c3a1f1dab6404197c376670cc8d932aa3bf4e8038d2c3e4bfeaf654532a1488",
     "shape": "SQUIRCLE"
   },
+  "samples/remotecompose::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_launcher-shapes.png": {
+    "module": "samples/remotecompose",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_xhdpi_launcher-shapes.png",
+    "resourceId": "mipmap/ic_launcher",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "03bd9f5789fdb524179c4d8e53a907078a7031186b8c28b53fe097204160f400",
+    "shape": null
+  },
   "samples/remotecompose::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_LEGACY.png": {
     "module": "samples/remotecompose",
     "qualifiers": "xhdpi",
@@ -727,6 +763,15 @@
     "resourceType": "ADAPTIVE_ICON",
     "sha256": "7c3a1f1dab6404197c376670cc8d932aa3bf4e8038d2c3e4bfeaf654532a1488",
     "shape": "SQUIRCLE"
+  },
+  "samples/remotecompose::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_launcher-shapes.png": {
+    "module": "samples/remotecompose",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_round_xhdpi_launcher-shapes.png",
+    "resourceId": "mipmap/ic_launcher_round",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "03bd9f5789fdb524179c4d8e53a907078a7031186b8c28b53fe097204160f400",
+    "shape": null
   },
   "samples/wear::drawable/ic_launcher_background::renders/resources/drawable/ic_launcher_background_xhdpi.png": {
     "module": "samples/wear",
@@ -881,6 +926,15 @@
     "sha256": "6c0da5711d7211f7ab91eaf1ff19f92bcc3edafbfa6482e2235a79d8b8d01821",
     "shape": "SQUIRCLE"
   },
+  "samples/wear::mipmap/ic_launcher::renders/resources/mipmap/ic_launcher_xhdpi_launcher-shapes.png": {
+    "module": "samples/wear",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_xhdpi_launcher-shapes.png",
+    "resourceId": "mipmap/ic_launcher",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "740d1d98d996ab5fb76d21c03a63d065a6354bf9d2f49211655dcfda3d34d994",
+    "shape": null
+  },
   "samples/wear::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_LEGACY.png": {
     "module": "samples/wear",
     "qualifiers": "xhdpi",
@@ -997,5 +1051,14 @@
     "resourceType": "ADAPTIVE_ICON",
     "sha256": "6c0da5711d7211f7ab91eaf1ff19f92bcc3edafbfa6482e2235a79d8b8d01821",
     "shape": "SQUIRCLE"
+  },
+  "samples/wear::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_launcher-shapes.png": {
+    "module": "samples/wear",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_round_xhdpi_launcher-shapes.png",
+    "resourceId": "mipmap/ic_launcher_round",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "740d1d98d996ab5fb76d21c03a63d065a6354bf9d2f49211655dcfda3d34d994",
+    "shape": null
   }
 }

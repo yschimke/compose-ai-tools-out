@@ -32,6 +32,7 @@ Rendered from `:<module>:composePreviewRenderAndroidResources`. One row per (res
 | `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle.png" height="96" /> |
 | `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-dark.png" height="96" /> |
 | `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-light.png" height="96" /> |
+| `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | — | <img src="renders/samples/android/resources/mipmap/ic_launcher_xhdpi_launcher-shapes.png" height="96" /> |
 | `mipmap/ic_launcher_no_monochrome` | ADAPTIVE_ICON | `xhdpi` | — | <img src="renders/samples/android/resources/mipmap/ic_launcher_no_monochrome_xhdpi_LEGACY.png" height="96" /> |
 | `mipmap/ic_launcher_no_monochrome` | ADAPTIVE_ICON | `xhdpi` | CIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_circle.png" height="96" /> |
 | `mipmap/ic_launcher_no_monochrome` | ADAPTIVE_ICON | `xhdpi` | CIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_circle_themed-dark.png" height="96" /> |
@@ -45,6 +46,7 @@ Rendered from `:<module>:composePreviewRenderAndroidResources`. One row per (res
 | `mipmap/ic_launcher_no_monochrome` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_squircle.png" height="96" /> |
 | `mipmap/ic_launcher_no_monochrome` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_squircle_themed-dark.png" height="96" /> |
 | `mipmap/ic_launcher_no_monochrome` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_squircle_themed-light.png" height="96" /> |
+| `mipmap/ic_launcher_no_monochrome` | ADAPTIVE_ICON | `xhdpi` | — | <img src="renders/samples/android/resources/mipmap/ic_launcher_no_monochrome_xhdpi_launcher-shapes.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | — | <img src="renders/samples/android/resources/mipmap/ic_launcher_round_xhdpi_LEGACY.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | CIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_circle.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | CIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_circle_themed-dark.png" height="96" /> |
@@ -58,6 +60,7 @@ Rendered from `:<module>:composePreviewRenderAndroidResources`. One row per (res
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle_themed-dark.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/android/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle_themed-light.png" height="96" /> |
+| `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | — | <img src="renders/samples/android/resources/mipmap/ic_launcher_round_xhdpi_launcher-shapes.png" height="96" /> |
 
 ### samples/remotecompose
 
@@ -80,6 +83,7 @@ Rendered from `:<module>:composePreviewRenderAndroidResources`. One row per (res
 | `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/remotecompose/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle.png" height="96" /> |
 | `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/remotecompose/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-dark.png" height="96" /> |
 | `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/remotecompose/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-light.png" height="96" /> |
+| `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | — | <img src="renders/samples/remotecompose/resources/mipmap/ic_launcher_xhdpi_launcher-shapes.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | — | <img src="renders/samples/remotecompose/resources/mipmap/ic_launcher_round_xhdpi_LEGACY.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | CIRCLE | <img src="renders/samples/remotecompose/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_circle.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | CIRCLE | <img src="renders/samples/remotecompose/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_circle_themed-dark.png" height="96" /> |
@@ -93,6 +97,7 @@ Rendered from `:<module>:composePreviewRenderAndroidResources`. One row per (res
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/remotecompose/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/remotecompose/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle_themed-dark.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/remotecompose/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle_themed-light.png" height="96" /> |
+| `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | — | <img src="renders/samples/remotecompose/resources/mipmap/ic_launcher_round_xhdpi_launcher-shapes.png" height="96" /> |
 
 ### samples/wear
 
@@ -115,6 +120,7 @@ Rendered from `:<module>:composePreviewRenderAndroidResources`. One row per (res
 | `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/wear/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle.png" height="96" /> |
 | `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/wear/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-dark.png" height="96" /> |
 | `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/wear/resources/mipmap/ic_launcher_xhdpi_SHAPE_squircle_themed-light.png" height="96" /> |
+| `mipmap/ic_launcher` | ADAPTIVE_ICON | `xhdpi` | — | <img src="renders/samples/wear/resources/mipmap/ic_launcher_xhdpi_launcher-shapes.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | — | <img src="renders/samples/wear/resources/mipmap/ic_launcher_round_xhdpi_LEGACY.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | CIRCLE | <img src="renders/samples/wear/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_circle.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | CIRCLE | <img src="renders/samples/wear/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_circle_themed-dark.png" height="96" /> |
@@ -128,4 +134,5 @@ Rendered from `:<module>:composePreviewRenderAndroidResources`. One row per (res
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/wear/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/wear/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle_themed-dark.png" height="96" /> |
 | `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | SQUIRCLE | <img src="renders/samples/wear/resources/mipmap/ic_launcher_round_xhdpi_SHAPE_squircle_themed-light.png" height="96" /> |
+| `mipmap/ic_launcher_round` | ADAPTIVE_ICON | `xhdpi` | — | <img src="renders/samples/wear/resources/mipmap/ic_launcher_round_xhdpi_launcher-shapes.png" height="96" /> |
 
