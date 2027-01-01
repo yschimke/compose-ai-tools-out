@@ -224,6 +224,123 @@
     "sha256": "dfb8e9cd4418e6f5198f45554af883916ee17bdc555af2a31a41ac48b6f907c9",
     "shape": "SQUIRCLE"
   },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_LEGACY.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_LEGACY.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "ba71cbebd2ec340440337d2badf12aca9cdd3cba2275414d03f185fae47d038f",
+    "shape": null
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_circle.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_circle.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "64e4339160926f56e29bebf8fbdf78d26fe80ed1db1463edf618bef34b2f3b67",
+    "shape": "CIRCLE"
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_circle_themed-dark.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_circle_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "d6d78a061427b385bf3f44856a46dae1a7e31806e51d06c95b4d11fdff6f8562",
+    "shape": "CIRCLE"
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_circle_themed-light.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_circle_themed-light.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "10ee39f4e236150bc8c4242dfb8a601d733c22072a95e2a7fc13cebb9a068d70",
+    "shape": "CIRCLE"
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_rounded_square.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_rounded_square.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "2e82e6e8e5c2d128f26d77b0a2acc2954af6ee88d66b95c25c147c5235ae2e7a",
+    "shape": "ROUNDED_SQUARE"
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_rounded_square_themed-dark.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_rounded_square_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "d36f3dafe3fb3bc706c2cf37105e1e70f419ca53bb2a8507efd58276eb21adca",
+    "shape": "ROUNDED_SQUARE"
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_rounded_square_themed-light.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_rounded_square_themed-light.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "350bc48f1117564b7e7b32a46dcb5583520a1f4ea8ebe7815da2e163049d70a9",
+    "shape": "ROUNDED_SQUARE"
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_square.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_square.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "657c477491aea221bbe1df5f31c82d68971f83adbf025a022e35ef50110c6dce",
+    "shape": "SQUARE"
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_square_themed-dark.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_square_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "3a2409a770dfedcb97fd80f3faa1a94208564fb87d79944c4bd8fd4b71812440",
+    "shape": "SQUARE"
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_square_themed-light.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_square_themed-light.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "01016a301f830c7dba460f1ec03144f324575fc5b75cb98bc3f7515a42a9a905",
+    "shape": "SQUARE"
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_squircle.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_squircle.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "eabe82237d8e7000e5023a7e733d4a1b5a6abfb30e8dee9b5bb8a0914faa8942",
+    "shape": "SQUIRCLE"
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_squircle_themed-dark.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_squircle_themed-dark.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "3782c35b9fe6f0f9b26e0e80500afc70736d167937146a5d9f959e8a96f672ce",
+    "shape": "SQUIRCLE"
+  },
+  "samples/android::mipmap/ic_launcher_no_monochrome::renders/resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_squircle_themed-light.png": {
+    "module": "samples/android",
+    "qualifiers": "xhdpi",
+    "renderBasename": "resources/mipmap/ic_launcher_no_monochrome_xhdpi_SHAPE_squircle_themed-light.png",
+    "resourceId": "mipmap/ic_launcher_no_monochrome",
+    "resourceType": "ADAPTIVE_ICON",
+    "sha256": "543b197e3461bba8a173f8572f2f59e7086dfd3a5c0586d22efb2df9f301f9d2",
+    "shape": "SQUIRCLE"
+  },
   "samples/android::mipmap/ic_launcher_round::renders/resources/mipmap/ic_launcher_round_xhdpi_LEGACY.png": {
     "module": "samples/android",
     "qualifiers": "xhdpi",
