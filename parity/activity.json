@@ -1,11 +1,59 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-28T06:23:36.261Z",
+  "generatedAt": "2027-01-01T10:38:19.882Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "c9ab456d2c559ca00412b7759937087429ee109c",
+        "subject": "chore(main): release 2.116.1 (#6988)",
+        "at": "2027-01-01T10:08:30Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "004687efd1a22d9e1fe085975d4e758f03a8e51e",
+        "subject": "fix(deps): update compose-preview-daemon to 3.31.0 and contracts to 3.52.1 (#6992)",
+        "at": "2027-01-01T09:57:23Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "4ba32e476cc8243d464c7815b9626387aa6e6d02",
+        "subject": "test: compile the screenshot-test sample with TestBalloon applied (#6990)",
+        "at": "2026-12-30T19:11:19Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "1e49330ff620add7db67d58139923fa917c5b570",
+        "subject": "fix(deps): update dependency com.github.luben:zstd-jni to v1.6.0-3 (#6987)",
+        "at": "2026-12-30T01:53:26Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "473affa8c160d9c3ee37d63eee1e3b76e92ba94f",
+        "subject": "ci: show on pull requests whether an agent has reviewed them (#6986)",
+        "at": "2026-12-28T13:38:01Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a68afa935df5f229d155ec6d964a4758bb241800",
+        "subject": "chore(deps): bump the actions-minor group with 2 updates (#6985)",
+        "at": "2026-12-28T10:53:21Z",
+        "author": "dependabot[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "7c1d236c0dddf5ab9c964470661c8617514dcc2e",
         "subject": "test: let CI's mirrors appear in the bundle repositories test (#6984)",
@@ -434,54 +482,6 @@
         "sha": "7e294278f5fbfa6ea313aa3cfb50d8263075d834",
         "subject": "fix(discovery): include locale in multipreview variant suffixes (#6930)",
         "at": "2026-12-20T00:34:31Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "32c1e1687ed90cd260d956010c78ae8bb858405f",
-        "subject": "ci(security): validate handoff PR number and gate claude workflow on author association (#6929)",
-        "at": "2026-12-19T22:09:47Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5abef629ee4607efd7290e61643d6b58b231528e",
-        "subject": "ci: resolve Gradle dependencies through gradle-central-mirror and coo.ee Maven cache (#6928)",
-        "at": "2026-12-19T21:43:39Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "50c171a62bf7fe79ffe32c4551512f571efda590",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.17.0 (#6926)",
-        "at": "2026-12-19T18:34:54Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6e0c8ce8b22fd2ddcf550dae93fd76d4df563f51",
-        "subject": "chore(ci): update the design-artifacts export driver to v2.113.4 (#6925)",
-        "at": "2026-12-19T18:23:29Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5110bbf63293def59ab23ee2413e2d404b39fb18",
-        "subject": "chore(main): release 2.113.4 (#6922)",
-        "at": "2026-12-19T14:21:29Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5db60f9f03d30f5e3271b88b90794be143937453",
-        "subject": "fix(deps): update compose-preview-daemon to 3.30.8 (#6923)",
-        "at": "2026-12-19T13:39:24Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
