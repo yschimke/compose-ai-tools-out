@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2027-01-01T10:38:19.882Z",
+  "generatedAt": "2027-01-01T12:26:44.806Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "b6fe6bf0cb6486f4aaf694f93c35d177a9035a2d",
+        "subject": "fix(deps): update rc-players to 5.0.0 (#6994)",
+        "at": "2027-01-01T12:13:41Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "cc411da6e0227108a45ec69b9f1cef1c349f27fb",
+        "subject": "chore: prune design evidence that nothing references (#6991)",
+        "at": "2027-01-01T12:05:16Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f521e47a24fe2b401b751897afdfb3c51203bf1b",
+        "subject": "feat: render themed icons for launcher icons without a monochrome layer (#6989)",
+        "at": "2027-01-01T12:04:59Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "c9ab456d2c559ca00412b7759937087429ee109c",
         "subject": "chore(main): release 2.116.1 (#6988)",
@@ -458,30 +482,6 @@
         "sha": "1c0448584908e7d3e9c35fbbda2f8bc870de07dd",
         "subject": "feat(remotecompose-json): every graphicsLayer attribute and an image component in the state profile (#6933)",
         "at": "2026-12-20T18:37:58Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "48575b9e94f120e5d91a5a31260a4cb3083ad8af",
-        "subject": "fix(deps): update roborazzi to v1.82.0 (#6932)",
-        "at": "2026-12-20T11:03:38Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "bcd28c8417a87dc3f85878a3f884656ffded9eeb",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:rc-players-bom to v4.18.1 (#6931)",
-        "at": "2026-12-20T05:03:15Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7e294278f5fbfa6ea313aa3cfb50d8263075d834",
-        "subject": "fix(discovery): include locale in multipreview variant suffixes (#6930)",
-        "at": "2026-12-20T00:34:31Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
