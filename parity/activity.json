@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2027-01-01T12:26:44.806Z",
+  "generatedAt": "2027-01-01T16:31:39.730Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/compose-ai-tools",
     "ref": "main",
     "events": [
+      {
+        "sha": "52c1d8b1b64935ec337bf278a97a4126d247497d",
+        "subject": "chore(main): release 2.117.0 (#6995)",
+        "at": "2027-01-01T16:05:54Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "b6fe6bf0cb6486f4aaf694f93c35d177a9035a2d",
         "subject": "fix(deps): update rc-players to 5.0.0 (#6994)",
@@ -475,14 +483,6 @@
         "subject": "chore(main): release 2.114.0 (#6927)",
         "at": "2026-12-20T19:16:26Z",
         "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1c0448584908e7d3e9c35fbbda2f8bc870de07dd",
-        "subject": "feat(remotecompose-json): every graphicsLayer attribute and an image component in the state profile (#6933)",
-        "at": "2026-12-20T18:37:58Z",
-        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       }
